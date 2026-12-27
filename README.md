@@ -1,20 +1,42 @@
 # Autonomous Scientific Conjecture Discovery in Computational Developmental Biology
 
-A hardened, multi-subagent implementation of Anthropic's **Claude Conjectures** (*Scaling agentic discovery reveals anomalous biological phenomena*, Dec 2026) applied to **Computational Developmental Biology**.
+A hardened, multi-subagent implementation of Anthropic's **Claude Conjectures** (*Scaling agentic discovery reveals anomalous biological phenomena*, Dec 2026) applied to **Computational Developmental Biology** — combining concurrent literature/dataset reconnaissance, multi-engine computational simulation, real open-licensed empirical validation across 6 developmental atlases, and zero-trust independent red-team falsification.
 
-## Architecture
-- **`conjecture-discovery-skill/`** — Reusable, hardened 3-tier exploration × 5-stage discovery funnel skill (`SKILL.md`, `references/`, `examples/`, and executable CLI `scripts/conjecture_pipeline.py`) featuring:
-  - Deterministic hybrid deduplication (SHA-256 canonical fingerprint + auditable Token-Jaccard clustering)
-  - Programmatic 5-gate adversarial enforcement (permutation nulls + BH-FDR $q < 0.05$, 8-point developmental-biology artifact checklist, orthogonal multi-engine/empirical verification, standalone one-click reproduction, literature novelty verification)
-  - Separate `CALIBRATION_REDISCOVERY` positive-control log and `REJECTED` falsification ledger
-  - Multi-subagent concurrency protocol (Wave 0 literature/dataset scouts → Wave 1 parallel Explorers → Wave 2 zero-trust independent Red-Team Auditors)
-- **`literature_scan/`** — Wave 0 parallel 6-subagent reconnaissance across 170+ verified primary papers (2015–Dec 2026) and 20 programmatically verified (`HTTP 200`) open-licensed empirical developmental datasets, synthesized in `literature_review_comp_dev_bio.md`.
-- **`track_a_segmentation_clock/`** — **Track A:** Nonreciprocal Entrainment Asymmetry, Delay–Mitosis Resonance, and Collective Precision Laws of the Vertebrate Segmentation Clock (4 orthogonal engines + real empirical validation on Sanchez 2022 [$N=505$ mouse PSM explants], Webb 2016 [$N=147$ isolated zebrafish Her1 cells across 4 days], and van Oostrom Nov 2026 [mouse embryos & human axioloids]).
-- **`track_b_waddington_geometry/`** — **Track B:** Riemannian Metric-Induced Phantom Curl Flux, Covariant Thermodynamic Pullback, and Global-vs-Local Bifurcation Signatures in Single-Cell Waddington Landscapes (3 orthogonal engines + real empirical validation on Pijuan-Sala 2019 mouse gastrulation, Packer 2019 *C. elegans* invariant lineage, and Weinreb 2020 LARRY clonal hematopoiesis).
+## Architecture & Funnel Results
 
-## Status
-- [x] Stage 1–2: Reconstructed & smoke-tested `conjecture-discovery` skill
-- [x] Wave 0: 6-subagent parallel literature & open-dataset reconnaissance (`scan_01`–`scan_06`)
-- [x] Wave 1: Parallel Track A & Track B Explorer runs (Stages 0–3)
-- [ ] Wave 2: Independent Zero-Trust Red-Team Audits (in progress)
-- [ ] Stage 5: Final Conjecture Catalogs, visually verified multi-panel figures & synthesis reports
+| Track | Public Empirical Datasets Audited | Raw Leads | Deduped | Promoted (`CONJ`) | Calibration (`CAL`) | Falsified (`REJ`) | Max BH-FDR $q$ | One-Click Repro |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Track A: Vertebrate Segmentation Clock** (`track_a_segmentation_clock/`) | Sanchez 2022 ($N=505$ mouse PSM tracks / 28 paired dates), Webb 2016 ($N=147$ isolated zebrafish Her1 cells / 4 days), van Oostrom Nov 2026 ($N=3$ mouse embryos + $N=10$ human axioloids) | 11 | 9 | **3** (2 `NOVEL`, 1 `PARTIAL_EXT`) | **3** | **3** | `0.0126` | Verified (`exit 0`, 77.7s) |
+| **Track B: Single-Cell Waddington Landscapes** (`track_b_waddington_geometry/`) | Pijuan-Sala 2019 (16 mouse embryos native PCA/UMAP), Packer 2019 (89,701 *C. elegans* cells / 7 batches / 515 invariant lineages), Weinreb 2020 LARRY (130,887 cells / 4,593 clonal transitions) | 12 | 10 | **5** (2 `NOVEL`, 3 `PARTIAL_EXT`) | **3** | **2** | `0.0049` | Verified (`exit 0`) |
+| **Total** | **6 Cross-Species Open Developmental Atlases** | **23** | **19** | **8** (4 `NOVEL`, 4 `PARTIAL_EXT`) | **6** | **5** | **`<= 0.0126`** | **100% Pass** |
+
+---
+
+## Audited Summary Figures
+
+### Track A — Vertebrate Segmentation Clock
+![Track A Audited Landscape](track_a_segmentation_clock/assets/track_a_audited_landscape.png)
+
+### Track B — Single-Cell Waddington Landscapes
+![Track B Audited Landscape](track_b_waddington_geometry/assets/track_b_audited_landscape.png)
+
+---
+
+## Repository Navigation
+
+- **Comprehensive Synthesis Report (Chinese):** [`dual_track_discovery_report.md`](dual_track_discovery_report.md)
+- **Hardened Discovery Skill (`conjecture-discovery`):** [`conjecture-discovery-skill/SKILL.md`](conjecture-discovery-skill/SKILL.md) & executable CLI [`conjecture-discovery-skill/scripts/conjecture_pipeline.py`](conjecture-discovery-skill/scripts/conjecture_pipeline.py)
+- **Wave 0 Parallel Literature & Verified Open-Dataset Scans (170+ papers, 20 HTTP-200 datasets):**
+  - Synthesis & Dual-Track Selection: [`literature_scan/literature_review_comp_dev_bio.md`](literature_scan/literature_review_comp_dev_bio.md)
+  - Individual Scans: `scan_01_morphogen_scaling.md` through `scan_06_public_datasets.md`
+- **Track A (`track_a_segmentation_clock/`):**
+  - Audited 5-Gate Conjecture Catalog: [`track_a_segmentation_clock/campaign/conjecture_catalog.md`](track_a_segmentation_clock/campaign/conjecture_catalog.md)
+  - Zero-Trust Red-Team Audit Report: [`track_a_segmentation_clock/red_team_audit_report.md`](track_a_segmentation_clock/red_team_audit_report.md)
+  - One-Click Reproduction Script: [`track_a_segmentation_clock/campaign/repro_scripts/reproduce_track_a_audited.py`](track_a_segmentation_clock/campaign/repro_scripts/reproduce_track_a_audited.py)
+- **Track B (`track_b_waddington_geometry/`):**
+  - Audited 5-Gate Conjecture Catalog: [`track_b_waddington_geometry/campaign/conjecture_catalog.md`](track_b_waddington_geometry/campaign/conjecture_catalog.md)
+  - Zero-Trust Red-Team Audit Report: [`track_b_waddington_geometry/red_team_audit_report.md`](track_b_waddington_geometry/red_team_audit_report.md)
+  - One-Click Reproduction Script: [`track_b_waddington_geometry/campaign/repro_scripts/reproduce_track_b_audited.py`](track_b_waddington_geometry/campaign/repro_scripts/reproduce_track_b_audited.py)
+
+## Reproduction Note
+Third-party empirical archives (`*/raw_data/`) are excluded from git via `.gitignore`; exact unauthenticated `HTTP 200` download URLs (CC0 / CC-BY-4.0 / MIT) are documented in [`literature_scan/scan_06_public_datasets.md`](literature_scan/scan_06_public_datasets.md). Once fetched into `raw_data/`, run each track's standalone reproduction script under `campaign/repro_scripts/` and regenerate the summary figures via `python3 scripts/generate_final_audited_figures.py`.

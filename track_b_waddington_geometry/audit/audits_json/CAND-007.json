@@ -1,0 +1,30 @@
+{
+  "candidate_id": "CAND-007",
+  "lead_id": "LEAD-00009",
+  "title": "Separatrix-Corridor Variance Inversion in LARRY Day 2 bipotent clones and post-commitment EWS decoupling in C. elegans embryogenesis",
+  "claim": "Day 2 Undifferentiated LARRY clones that subsequently split bipotently into Neutrophil+Monocyte exhibit lower within-group progenitor covariance eigenvalue than unipotent clones, inverting local Critical Slowing Down predictions; in C. elegans, population lam_max(Sigma) and I_C rise post-commitment confounded by UMI depletion.",
+  "evidence_summary": "DECISIVELY FALSIFIED ON 4 INDEPENDENT GROUNDS FROM RAW DATA (raw_data/larry_metadata.txt.gz, larry_clones.mtx.gz, packer19_small.h5ad): (1) Exact 1:1 Maturity Matching on SPRING maturity axis (n=157/fate, med dist 0.004 SD) destroys the inversion: Bipotent lam_max=0.1155 vs Neut=0.1202, Mono=0.1320 (rho=0.9165, 1000-perm p=0.2438). (2) SPRING Coordinate Compression Artifact: bipotent clones sit in significantly denser/compressed SPRING regions (r30 MW p=4.43e-5); scale-invariant unweighted kNN-hop geodesic distance eliminates the inversion completely (Bipotent 7.058 vs Neut 6.698 / Mono 7.057 hops -> ratio = 1.0263, slightly WIDER). (3) Future-Fate Boundary-Conditioning (Berkson Selection) Null: fitting a trivial smooth linear logistic fate gradient P(Neut|sx,sy) with calibrated Beta-Binomial dispersion matching exact 21.9% bipotent rate on n=718 eligible clones reproduces the exact observed ratio with ZERO dynamical separatrix squeezing (sim rho_2d med=0.741 vs real 0.674, p=0.197; sim rho_trans med=0.570 vs real 0.666, p=0.880!). (4) Replicate & C. elegans Failures: all Day 2 LARRY clones come from Well 0 only, 0/7 Day 2 libraries are individually significant (largest library LSK_d2_2 reverses to rho=1.029, p=0.451), and exact 500-UMI multinomial downsampling of all 6,188 Packer C. elegans cells disproves the UMI-depletion explanation (Spearman(time, I_C)=0.666 p=6.85e-6 and Spearman(orig_umi, I_C)=-0.720 p=4.95e-7 persist unchanged at fixed 500 UMIs/cell, driven by 28-neuron subtype lineage divergence rather than UMI dropout; within single neuron types late/early lam_max ratio is only 1.157).",
+  "orthogonal_summary": "FAILS spatially structured boundary-conditioning null, exact maturity matching, scale-invariant geodesic distance, library replication, and C. elegans exact UMI downsampling.",
+  "why_it_matters": "Major red-team safeguard: demonstrates how conditioning on future clonal fate labels (bipotent overlap band) + embedding compression + maturity confounding creates an illusory 'CSD inversion' that beats naive global label-permutation nulls.",
+  "closest_prior_art": "Weinreb et al. (2020, Science) LARRY dataset; Packer et al. (2019, Science) C. elegans atlas; classical Berkson/boundary-selection conditioning bias.",
+  "failure_boundaries": "Completely accounted for by maturity confounding, SPRING coordinate compression, and smooth-gradient future-fate boundary conditioning.",
+  "verification_protocol": "Recompute LARRY Day 2 dispersion after 1:1 maturity matching, kNN-hop geodesic normalization, and against a calibrated smooth linear logistic fate-map null; downsample Packer C. elegans to fixed 500 UMIs/cell.",
+  "primary_p_value": 0.243756,
+  "perm_p_value": 0.196803,
+  "effect_size_summary": "1:1 mat-matched rho=0.917 (p=0.244); kNN-hop ratio=1.026; logistic null p=0.197 (2D) / 0.880 (trans)",
+  "replicate_unit": "n=718-976 LARRY clones across 7 Day-2 libraries (Well 0); N=7 Packer batches (UMI-500)",
+  "null_model_pass": false,
+  "artifact_checklist_pass": false,
+  "orthogonal_evidence_pass": false,
+  "independent_repro_pass": true,
+  "novelty_tier": "ARTIFACT_OR_FALSE",
+  "artifact_checks": {
+    "A4_pseudoreplication": "FAIL (Well 0 only at Day 2; 0/7 libraries significant; LSK_d2_2 reverses to 1.029)",
+    "A5_boundary": "FAIL (SPRING neck compression r30 MW p=4.43e-5; scale-invariant kNN-hop ratio=1.026)",
+    "A6_scale_invariance": "FAIL (vanishes under unweighted kNN-hop geodesic distance)",
+    "A7_confounders": "FAIL (1:1 maturity matching collapses rho to 0.917 p=0.244; n_d46 clone size p=1.23e-40; C. elegans UMI-500 disproves UMI-depletion mechanism)",
+    "A8_circularity": "FAIL (future-fate boundary conditioning on smooth logistic gradient reproduces exact effect: p=0.197 2D, p=0.880 trans)"
+  },
+  "repro_script_path": "repro_scripts/reproduce_track_b_audited.py",
+  "auditor_notes": "DECISIVELY REJECTED (FAILS Gates 1, 2, 3, 5 -> ARTIFACT_OR_FALSE). The Explorer's global label-permutation test tested the wrong null hypothesis (destroying spatial Neut-vs-Mono segregation). Against the correct spatially structured smooth linear logistic null calibrated to the exact 21.9% bipotent rate on n=718 clones, real LARRY shows zero excess squeezing (p=0.197 2D, p=0.880 transverse). Furthermore, 1:1 exact maturity matching destroys the effect (rho=0.917, p=0.244), scale-invariant kNN-hop geodesic distance eliminates it (ratio=1.026), 0/7 Day-2 libraries are individually significant, and exact 500-UMI multinomial downsampling of Packer C. elegans disproves the claimed UMI-depletion artifact."
+}

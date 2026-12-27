@@ -1,0 +1,185 @@
+{
+  "denom_theorem": [
+    {
+      "alpha": 1.0,
+      "kappa": 1.0,
+      "eq_om0_raw_euc": 7.570335790580722e-16,
+      "eq_om0_pb_naive": 7.570335790580722e-16,
+      "eq_om0_pb_riem": 7.570335790580722e-16,
+      "rot_om1_raw_euc": 0.41708298055992943,
+      "rot_om1_pb_naive": 0.41708298055992943,
+      "rot_om1_pb_riem": 0.41708298055992943
+    },
+    {
+      "alpha": 2.0,
+      "kappa": 4.0,
+      "eq_om0_raw_euc": 0.2849112965606987,
+      "eq_om0_pb_naive": 4.3438258877749254e-16,
+      "eq_om0_pb_riem": 7.570335790580722e-16,
+      "rot_om1_raw_euc": 0.35339822162416884,
+      "rot_om1_pb_naive": 0.2480584640875008,
+      "rot_om1_pb_riem": 0.41708298055992943
+    },
+    {
+      "alpha": 4.0,
+      "kappa": 16.0,
+      "eq_om0_raw_euc": 0.5964371164326929,
+      "eq_om0_pb_naive": 2.2102094168315326e-16,
+      "eq_om0_pb_riem": 7.570335790580722e-16,
+      "rot_om1_raw_euc": 0.5217891606772976,
+      "rot_om1_pb_naive": 0.12785495336090447,
+      "rot_om1_pb_riem": 0.41708298055992943
+    },
+    {
+      "alpha": 8.0,
+      "kappa": 64.0,
+      "eq_om0_raw_euc": 0.8419513023048637,
+      "eq_om0_pb_naive": 1.1084287430020656e-16,
+      "eq_om0_pb_riem": 7.570335790580722e-16,
+      "rot_om1_raw_euc": 0.7666248218611987,
+      "rot_om1_pb_naive": 0.06433689659343045,
+      "rot_om1_pb_riem": 0.41708298055992943
+    },
+    {
+      "alpha": 16.0,
+      "kappa": 256.0,
+      "eq_om0_raw_euc": 0.9533471118624604,
+      "eq_om0_pb_naive": 5.5458149660176964e-17,
+      "eq_om0_pb_riem": 7.570335790580722e-16,
+      "rot_om1_raw_euc": 0.9219026788106249,
+      "rot_om1_pb_naive": 0.032217201383981764,
+      "rot_om1_pb_riem": 0.41708298055992943
+    }
+  ],
+  "empirical_and_inj": {
+    "pijuansala_emp": {
+      "n_embryos": 16,
+      "kappa_med": 2.141331319011178,
+      "global_raw": 0.7085795493344893,
+      "global_naive_pb": 0.6654031122259176,
+      "global_riem_pb": 0.7075850168057093,
+      "global_swap_riem": 0.7834741910865771,
+      "shuf_riem_med": 0.6874727979448376,
+      "shuf_riem_p": 0.7822177822177823,
+      "embryo_med_raw": 0.6945188394522488,
+      "embryo_med_naive": 0.6638048066818243,
+      "embryo_med_riem": 0.7062661877071787,
+      "embryo_med_swap_riem": 0.7152166970617856,
+      "embryo_frac_riem_lt_raw": "9/16",
+      "embryo_p_raw_gt_riem": 0.6471405029296875,
+      "embryo_frac_riem_lt_swap": "11/16",
+      "embryo_p_swap_gt_riem": 0.28094482421875
+    },
+    "pijuansala_inj": {
+      "label": "PijuanSala_UMAP",
+      "eq_raw_med": 0.6056447015108388,
+      "rot_raw_med": 0.8085848018552539,
+      "eq_naive_med": 0.45063917995459574,
+      "rot_naive_med": 0.5268519328797856,
+      "eq_riem_med": 0.525833246022679,
+      "rot_riem_med": 0.5821923525323602,
+      "eq_swap_riem_med": 0.7719678327965672,
+      "riem_eq_suppression_x": 1.1663681461098396,
+      "riem_rot_retention": 0.7181831104283063,
+      "auc_raw": 0.998263888888889,
+      "auc_naive_pb": 0.8854166666666667,
+      "auc_riem_pb": 0.7534722222222222,
+      "auc_swap_riem": 0.9149305555555556,
+      "p_eq_raw_gt_riem": 1.233816146850586e-05,
+      "p_eq_swap_gt_riem": 5.960464477539063e-08
+    },
+    "packer_emp": {
+      "n_batches": 7,
+      "kappa_med": 46.6597110923845,
+      "kappa_p90": 362.82932754551183,
+      "global_raw": 0.9350721469770288,
+      "global_naive_pb": 0.18020925667547866,
+      "global_riem_pb": 0.2626724956886648,
+      "global_swap_riem": 0.5552508253633892,
+      "shuf_riem_med": 0.23972092514407692,
+      "shuf_riem_p": 0.6726546906187625,
+      "batch_med_raw": 0.9323341132676197,
+      "batch_med_naive": 0.24650986219871415,
+      "batch_med_riem": 0.2861836749688657,
+      "batch_med_swap_riem": 0.8441696918047928,
+      "batch_frac_riem_lt_raw": "7/7",
+      "batch_p_raw_gt_riem": 0.0078125,
+      "batch_frac_riem_lt_swap": "7/7",
+      "batch_p_swap_gt_riem": 0.0078125
+    },
+    "packer_inj": {
+      "label": "Packer_Spectral",
+      "eq_raw_med": 0.9554432131748558,
+      "rot_raw_med": 0.9523352945803304,
+      "eq_naive_med": 0.24074248778072074,
+      "rot_naive_med": 0.22641926804714257,
+      "eq_riem_med": 0.3528383585597744,
+      "rot_riem_med": 0.22138103060247907,
+      "eq_swap_riem_med": 0.8511692780556439,
+      "riem_eq_suppression_x": 2.698685063998939,
+      "riem_rot_retention": 0.2320205783958527,
+      "auc_raw": 0.375,
+      "auc_naive_pb": 0.2361111111111111,
+      "auc_riem_pb": 0.11631944444444445,
+      "auc_swap_riem": 0.16840277777777776,
+      "p_eq_raw_gt_riem": 5.960464477539063e-08,
+      "p_eq_swap_gt_riem": 5.960464477539063e-08
+    },
+    "larry_warped_emp": {
+      "n_transitions": 4593,
+      "kappa_med": 8.974571662317214,
+      "native_spring_eta": 0.6078933161883339,
+      "global_warped_raw": 0.8861113799674962,
+      "global_naive_pb": 0.42667977517581757,
+      "global_riem_pb": 0.6874539166553753,
+      "global_swap_riem": 0.9863435420615447,
+      "shuf_riem_med": 0.7402714489113941,
+      "shuf_riem_p": 0.001996007984031936,
+      "fold_med_raw": 0.8840289857544918,
+      "fold_med_naive": 0.4278980463725346,
+      "fold_med_riem": 0.6804246333261416,
+      "fold_med_swap_riem": 0.9861687678226021,
+      "fold_frac_riem_lt_raw": "8/8",
+      "fold_p_raw_gt_riem": 0.00390625,
+      "fold_frac_riem_lt_swap": "8/8",
+      "fold_p_swap_gt_riem": 0.00390625
+    }
+  },
+  "larry_n718_null": {
+    "n_eligible": 718,
+    "calibrated_phi": 0.3636001632907653,
+    "real_bipot_frac": 0.21866295264623956,
+    "sim_bipot_frac": 0.2200125348189415,
+    "real_rho_2d": 0.6737363894576869,
+    "sim_rho_2d_med": 0.7432295488279005,
+    "sim_rho_2d_ci90": [
+      0.6191585575553126,
+      0.8843652585624319
+    ],
+    "p_real_vs_calibrated_logistic_2d": 0.17582417582417584,
+    "real_rho_trans": 0.6656167218925582,
+    "sim_rho_trans_med": 0.5696107364703331,
+    "sim_rho_trans_ci90": [
+      0.4575216514902896,
+      0.709865183515511
+    ],
+    "p_real_vs_calibrated_logistic_trans": 0.8801198801198801
+  },
+  "orthogonal_3b": {
+    "cand002_mc": {
+      "med_raw": 0.6758002479556955,
+      "med_riem_pb": 0.6675081248804571,
+      "wilcoxon_p": 0.01171875
+    },
+    "cand004_tpe": {
+      "n_fwd": 149,
+      "n_rev": 37,
+      "tpe_area": 0.006176963438757426
+    },
+    "cand006_dt": {
+      "lam_ratio_015": 1.0106846341453397,
+      "lam_ratio_0075": 1.0120374578141744,
+      "rel_diff": 0.0013385220504303942
+    }
+  }
+}

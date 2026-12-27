@@ -1,0 +1,27 @@
+{
+  "candidate_id": "CAND-009",
+  "lead_id": "LEAD-00011",
+  "title": "[Calibration Control] Local supercritical pitchfork and saddle-node fold bifurcations exhibit pre-split CSD variance, skewness, and Mojtahedi I_C elevation",
+  "claim": "Approaching local supercritical pitchfork (mu -> 0-) and saddle-node fold (mu -> mu_c-) bifurcations where lam_max(J) -> 0-, upstream progenitor covariance leading eigenvalue increases ~4.7x-5.5x and 20-gene UMI-thinned Mojtahedi I_C rises ~1.5x-4.3x prior to fate transition.",
+  "evidence_summary": "Independent from-scratch 8-10 seed simulations: local supercritical pitchfork yields lam_max(Sigma) ratio 5.14x and 20-gene UMI Mojtahedi I_C ratio 1.56x (8/8 seeds > 1, Wilcoxon p=0.00391); local saddle-node fold yields lam_max(Sigma) ratio 5.17x and Mojtahedi I_C ratio 4.11x (8/8 seeds > 1, Wilcoxon p=0.00391).",
+  "orthogonal_summary": "Verified across two distinct local codimension-1 normal forms (supercritical pitchfork and saddle-node fold) with both 2D geometric covariance and 20-gene Poisson UMI-thinned I_C readouts.",
+  "why_it_matters": "Positive sensitivity calibration control proving the EWS detection pipeline faithfully detects classic local critical slowing down when it genuinely occurs, validating that blindness in CONJ-005 (CAND-006) is physical rather than a coding flaw.",
+  "closest_prior_art": "Scheffer et al. (2009, Nature 461:53; 2012, Science 338:344) Critical Slowing Down theory; Mojtahedi et al. (2016, PLoS Biol. 14:e2000640) critical transition index I_C.",
+  "failure_boundaries": "Fails completely at global heteroclinic binary-flip bifurcations (CONJ-005 / CAND-006) and produces false-positive pre-transition elevation inside post-fold saddle-node ghosts.",
+  "verification_protocol": "Simulate 10 seeds of supercritical pitchfork (mu=-1.5 -> -0.08) and fold (mu=-0.8 -> -0.06) SDEs and confirm lam_ratio > 2.5x and I_C ratio > 1.25x.",
+  "primary_p_value": 0.00390625,
+  "perm_p_value": null,
+  "effect_size_summary": "Pitchfork lam 5.14x / I_C 1.56x; Fold lam 5.17x / I_C 4.11x (8/8 seeds)",
+  "replicate_unit": "8-10 independent simulation seeds per local bifurcation family",
+  "null_model_pass": true,
+  "artifact_checklist_pass": true,
+  "orthogonal_evidence_pass": true,
+  "independent_repro_pass": true,
+  "novelty_tier": "KNOWN_REDISCOVERY",
+  "artifact_checks": {
+    "A1_convergence": "PASS",
+    "A2_multiseed": "PASS (8/8 seeds elevated in both pitchfork and fold)"
+  },
+  "repro_script_path": "repro_scripts/reproduce_track_b_audited.py",
+  "auditor_notes": "VERIFIED POSITIVE CALIBRATION CONTROL -> CALIBRATION_REDISCOVERY. Cleanly recovers textbook Scheffer (2009) / Mojtahedi (2016) local CSD sensitivity."
+}

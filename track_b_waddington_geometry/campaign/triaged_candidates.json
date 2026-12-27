@@ -1,0 +1,329 @@
+{
+  "generated_at": "2026-12-27T17:45:18Z",
+  "raw_lead_count": 12,
+  "unique_candidate_count": 10,
+  "jaccard_threshold": 0.55,
+  "candidates": [
+    {
+      "candidate_id": "CAND-003",
+      "representative_lead_id": "LEAD-00004",
+      "merged_lead_ids": [
+        "LEAD-00004",
+        "LEAD-00005"
+      ],
+      "fingerprints": [
+        "12ab1a2babc723e6",
+        "bf8dbccdc205aae5"
+      ],
+      "merge_reasons": [
+        "jaccard=0.730>=0.55"
+      ],
+      "domain": "waddington_cell_fate",
+      "entity_key": "covariant_thermodynamic_pullback",
+      "phenomenon_type": "ito_curvature_curl_cancellation",
+      "tiers_observed": [
+        "T1_BLIND_SCAN",
+        "T2_CROSS_STUDY_REAUDIT"
+      ],
+      "title": "Covariant Thermodynamic Metric-Diffusion Pullback eliminates both metric-gradient and noise-linear Ito-curvature phantom curl while preserving genuine GRN curl",
+      "claim": "In curved non-harmonic embeddings with noise D > 0, naive deterministic metric pullback G^{-1} F_tilde leaves a noise-linear residual Ito-curvature phantom curl (eta_det_pb = 0.920 * D, R^2 = 0.9997, reaching 0.274 at D=0.30); subtracting the metric/diffusion divergence via the Covariant Thermodynamic Pullback omega_cov = D(y)^{-1}(F_tilde - div D) collapses phantom curl to O(h^2) numerical floor across continuum SDEs, discrete Gillespie CMEs with UMI thinning, and three real developmental atlases while preserving genuine nonequilibrium GRN curl.",
+      "triage_score": 0.9733,
+      "score_breakdown": {
+        "effect_norm": 0.9833,
+        "surprise": 0.94,
+        "falsifiability": 0.98,
+        "breadth": 0.98,
+        "cross_tier_bonus": 1.0
+      },
+      "raw_p_values": [
+        3.05e-05,
+        3.05e-05
+      ],
+      "triage_rank": 1
+    },
+    {
+      "candidate_id": "CAND-001",
+      "representative_lead_id": "LEAD-00001",
+      "merged_lead_ids": [
+        "LEAD-00001",
+        "LEAD-00002"
+      ],
+      "fingerprints": [
+        "41e031058f2bb5bc"
+      ],
+      "merge_reasons": [
+        "exact_sha256_fingerprint"
+      ],
+      "domain": "waddington_cell_fate",
+      "entity_key": "riemannian_anisotropy_phantom_curl",
+      "phenomenon_type": "universal_anisotropy_curl_saturation",
+      "tiers_observed": [
+        "T1_BLIND_SCAN",
+        "T2_CROSS_STUDY_REAUDIT"
+      ],
+      "title": "Exact closed-form anisotropy scaling law and universal saturation of Riemannian metric-induced phantom curl and spurious EPR",
+      "claim": "Pushing a strictly detailed-balance zero-curl gradient landscape (F = -grad V, true curl = 0, true EPR = 0) through any non-isometric embedding with local inverse-metric anisotropy kappa(G) = lam1/lam2 generates Euclidean phantom curl obeying eta_Euc(kappa) = |kappa - 1| / sqrt(kappa^2 + R_H * kappa + 1) (R^2 = 1.0000 linear, R^2 = 0.996-0.999 curved shear across double/triple-well), saturating universally toward eta_Euc -> 1 at large kappa regardless of coupling weakness and inflating Euclidean HHD rotational energy up to 12.8% and Euclidean EPR by >40,000x.",
+      "triage_score": 0.9591,
+      "score_breakdown": {
+        "effect_norm": 0.9667,
+        "surprise": 0.92,
+        "falsifiability": 0.98,
+        "breadth": 0.95,
+        "cross_tier_bonus": 1.0
+      },
+      "raw_p_values": [
+        1e-06,
+        0.00391
+      ],
+      "triage_rank": 2
+    },
+    {
+      "candidate_id": "CAND-006",
+      "representative_lead_id": "LEAD-00008",
+      "merged_lead_ids": [
+        "LEAD-00008"
+      ],
+      "fingerprints": [
+        "356b9c4ac04caba4"
+      ],
+      "merge_reasons": [],
+      "domain": "waddington_cell_fate",
+      "entity_key": "global_heteroclinic_ews_decoupling",
+      "phenomenon_type": "local_csd_blindness_and_decoupling",
+      "tiers_observed": [
+        "T1_BLIND_SCAN"
+      ],
+      "title": "Complete local CSD blindness across global heteroclinic binary-flip bifurcations and perfect classification via the EWS-Fate Decoupling Index",
+      "claim": "In both smooth 2D Rand/Saez global heteroclinic binary-flip SDEs and orthogonal discrete Gillespie 3-gene GRNs (Pluri -> Mutual Toggle) with 20-gene UMI-thinned readouts, upstream progenitor fixed points stay strictly uniformly hyperbolic (lam_max(J) = -2.195) across the fate-flip point mu=0, keeping local covariance eigenvalue (0.82-1.11x) and Mojtahedi I_C (1.02-1.04x) completely blind while clonal sister-cell split rate surges to 50.3-52.3% and downstream transverse bimodality hits BC_perp = 0.77-0.93; the dimensionless EWS-Fate Decoupling Index Delta_EWS_fate separates global flips (median +1.86) from local pitchfork/fold bifurcations (median -1.97) with ROC-AUC = 1.000.",
+      "triage_score": 0.8968,
+      "score_breakdown": {
+        "effect_norm": 1.0,
+        "surprise": 0.92,
+        "falsifiability": 0.98,
+        "breadth": 0.94,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        7.7e-08
+      ],
+      "triage_rank": 3
+    },
+    {
+      "candidate_id": "CAND-004",
+      "representative_lead_id": "LEAD-00006",
+      "merged_lead_ids": [
+        "LEAD-00006"
+      ],
+      "fingerprints": [
+        "9fa0d27772c717f4"
+      ],
+      "merge_reasons": [],
+      "domain": "waddington_cell_fate",
+      "entity_key": "euclidean_lap_phantom_hysteresis",
+      "phenomenon_type": "spurious_path_irreversibility",
+      "tiers_observed": [
+        "T1_BLIND_SCAN"
+      ],
+      "title": "Euclidean Freidlin-Wentzell Least Action Paths generate large spurious forward-vs-reverse hysteresis loops on strictly reversible equilibrium landscapes",
+      "claim": "Minimizing the Euclidean Freidlin-Wentzell action S_Euc inside anisotropic or non-conformal embeddings breaks forward-vs-reverse instanton symmetry on a strictly reversible detailed-balance double-well potential (omega=0), generating phantom loop areas of 0.130-0.167 (normalized chord-squared, ~35-45% of a genuine omega=1.2 nonequilibrium loop) and path separations of 0.125-0.151; replacing S_Euc with the Riemannian action S_G suppresses spurious loop area by 194x-556x (to <0.0008) while preserving 100% of genuine nonequilibrium hysteresis (0.368-0.611).",
+      "triage_score": 0.8858,
+      "score_breakdown": {
+        "effect_norm": 0.95,
+        "surprise": 0.95,
+        "falsifiability": 0.99,
+        "breadth": 0.9,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        1e-05
+      ],
+      "triage_rank": 4
+    },
+    {
+      "candidate_id": "CAND-007",
+      "representative_lead_id": "LEAD-00009",
+      "merged_lead_ids": [
+        "LEAD-00009"
+      ],
+      "fingerprints": [
+        "edd869b0b0b7a0d6"
+      ],
+      "merge_reasons": [],
+      "domain": "waddington_cell_fate",
+      "entity_key": "separatrix_corridor_variance_inversion",
+      "phenomenon_type": "empirical_clonal_csd_inversion",
+      "tiers_observed": [
+        "T2_CROSS_STUDY_REAUDIT"
+      ],
+      "title": "Separatrix-Corridor Variance Inversion in LARRY Day 2 bipotent clones and post-commitment EWS decoupling in C. elegans embryogenesis",
+      "claim": "Inverting local Critical Slowing Down predictions, Day 2 Undifferentiated LARRY clones that subsequently split bipotently into Neutrophil+Monocyte (n=157 independent clones) exhibit significantly lower within-group progenitor covariance eigenvalue (lam_max = 0.1155) and tighter dispersion (0.269) than unipotent Neutrophil (0.2091) or Monocyte (0.1339) clones (ratio 0.674 vs 1000-perm null 0.996, p=0.0010; replicated inside maturity-matched LSK HSC/MPPs ratio=0.662, p=0.029 and LK ratio=0.809) while pinned on the transverse separatrix midline prior to a 5.37x Day 4/6 sister-spread explosion (p=5.69e-79); in C. elegans (N=7 batches), population lam_max(Sigma) and I_C similarly fail to peak before 210-300 min lineage commitment and instead rise post-commitment confounded by UMI depletion (rho=-0.361, p=0.039).",
+      "triage_score": 0.8406,
+      "score_breakdown": {
+        "effect_norm": 0.8,
+        "surprise": 0.96,
+        "falsifiability": 0.95,
+        "breadth": 0.92,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        0.001
+      ],
+      "triage_rank": 5
+    },
+    {
+      "candidate_id": "CAND-002",
+      "representative_lead_id": "LEAD-00003",
+      "merged_lead_ids": [
+        "LEAD-00003"
+      ],
+      "fingerprints": [
+        "986cba6ec0743f99"
+      ],
+      "merge_reasons": [],
+      "domain": "waddington_cell_fate",
+      "entity_key": "conformal_scale_gradient_curl",
+      "phenomenon_type": "isotropic_nonisometric_phantom_curl",
+      "tiers_observed": [
+        "T1_BLIND_SCAN"
+      ],
+      "title": "Strictly conformal angle-preserving embeddings (kappa == 1) still generate phantom Euclidean curl and >8,800x spurious EPR from conformal scale gradients",
+      "claim": "Even strictly conformal (100% locally isotropic, angle-preserving, kappa(G) == 1.0000 everywhere) nonlinear embeddings such as w = z + c*z^2 generate linear-scaling Euclidean phantom curl (eta_Euc = 0.206 * ||grad ln det G||, R^2 = 0.9997, reaching 0.222) and >8,800x spurious Euclidean EPR inflation (0.714 vs true 8.04e-5) via -grad(lambda) x grad(V_tilde), while vanishing Ito Laplacian drift (Delta_x Phi == 0 for 2D holomorphic maps) allows deterministic metric pullback G^{-1} F_tilde alone to cancel >99.5% of phantom curl.",
+      "triage_score": 0.8301,
+      "score_breakdown": {
+        "effect_norm": 0.8333,
+        "surprise": 0.93,
+        "falsifiability": 0.98,
+        "breadth": 0.8,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        1e-05
+      ],
+      "triage_rank": 6
+    },
+    {
+      "candidate_id": "CAND-005",
+      "representative_lead_id": "LEAD-00007",
+      "merged_lead_ids": [
+        "LEAD-00007"
+      ],
+      "fingerprints": [
+        "8f92c68a7127df5c"
+      ],
+      "merge_reasons": [],
+      "domain": "waddington_cell_fate",
+      "entity_key": "log1p_normalization_phantom_curl",
+      "phenomenon_type": "transcriptomic_transform_curl_artifact",
+      "tiers_observed": [
+        "T1_BLIND_SCAN"
+      ],
+      "title": "Standard scRNA-seq log1p normalization alone induces 41x phantom Euclidean curl in strictly detailed-balance discrete Gillespie GRNs",
+      "claim": "Even without UMAP or any dimensionality-reduction embedding, standard coordinate-wise log1p(n) scRNA-seq count transformation induces a spatially varying anisotropic metric G_log1p(y) = diag(e^{-2y1}, e^{-2y2}) (median kappa_D = 2.16) that inflates exact discrete CME Kramers-Moyal Euclidean curl of a strictly Kolmogorov detailed-balance birth-death GRN 41x (0.0029 -> 0.1203), which Covariant Diffusion Pullback collapses 25x back to 0.0048; however, in finite-sample 15-30% UMI-thinned clouds, shot noise sets an ~0.41-0.56 curl floor that masks pure log1p distortion until combined with embedding warp.",
+      "triage_score": 0.787,
+      "score_breakdown": {
+        "effect_norm": 0.7,
+        "surprise": 0.9,
+        "falsifiability": 0.95,
+        "breadth": 0.85,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        0.00195
+      ],
+      "triage_rank": 7
+    },
+    {
+      "candidate_id": "CAND-010",
+      "representative_lead_id": "LEAD-00012",
+      "merged_lead_ids": [
+        "LEAD-00012"
+      ],
+      "fingerprints": [
+        "8bd756be6c77cc39"
+      ],
+      "merge_reasons": [],
+      "domain": "waddington_cell_fate",
+      "entity_key": "extreme_kappa_pullback_breakdown",
+      "phenomenon_type": "ill_conditioned_metric_inversion_limit",
+      "tiers_observed": [
+        "T1_BLIND_SCAN"
+      ],
+      "title": "Extreme embedding ill-conditioning (kappa(G) > 100 in Spectral/Laplacian eigenmaps) bounds local k-NN metric pullback inversion accuracy",
+      "claim": "When nonlinear embeddings induce extreme local metric condition numbers (kappa(G) > 100, e.g., Spectral_Laplacian on 10D SDE with median kappa = 155.9, or Packer C. elegans p90 kappa = 527), finite-sample k-NN inversion G^{-1} amplifies local regression variance and leaves an elevated residual pullback floor (eta_cov = 0.337 on 10D SDE vs 0.044 at kappa = 7.5), establishing an explicit conditioning ceiling for empirical local pullback estimators.",
+      "triage_score": 0.7092,
+      "score_breakdown": {
+        "effect_norm": 0.6,
+        "surprise": 0.72,
+        "falsifiability": 0.92,
+        "breadth": 0.85,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        0.0005
+      ],
+      "triage_rank": 8
+    },
+    {
+      "candidate_id": "CAND-009",
+      "representative_lead_id": "LEAD-00011",
+      "merged_lead_ids": [
+        "LEAD-00011"
+      ],
+      "fingerprints": [
+        "072f8685602c1456"
+      ],
+      "merge_reasons": [],
+      "domain": "waddington_cell_fate",
+      "entity_key": "local_pitchfork_fold_csd_spike",
+      "phenomenon_type": "calibration_local_critical_slowing_down",
+      "tiers_observed": [
+        "T1_BLIND_SCAN"
+      ],
+      "title": "[Calibration Control] Local supercritical pitchfork and saddle-node fold bifurcations exhibit pre-split CSD variance, skewness, and Mojtahedi I_C elevation",
+      "claim": "Approaching local supercritical pitchfork (mu -> 0-) and saddle-node fold (mu -> mu_c-) bifurcations where lam_max(J) -> 0-, upstream progenitor covariance leading eigenvalue increases 2.85x-5.14x, 20-gene UMI-thinned Mojtahedi I_C rises 1.32x-1.35x, and fold longitudinal skewness doubles (0.60 -> 1.24) before fate split.",
+      "triage_score": 0.6229,
+      "score_breakdown": {
+        "effect_norm": 0.7333,
+        "surprise": 0.15,
+        "falsifiability": 0.98,
+        "breadth": 0.85,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        1e-05
+      ],
+      "triage_rank": 9
+    },
+    {
+      "candidate_id": "CAND-008",
+      "representative_lead_id": "LEAD-00010",
+      "merged_lead_ids": [
+        "LEAD-00010"
+      ],
+      "fingerprints": [
+        "19982810a62144b4"
+      ],
+      "merge_reasons": [],
+      "domain": "waddington_cell_fate",
+      "entity_key": "isometric_pca_zero_phantom_curl",
+      "phenomenon_type": "calibration_isometric_invariance",
+      "tiers_observed": [
+        "T1_BLIND_SCAN"
+      ],
+      "title": "[Calibration Control] Orthogonal isometric rotations and isometric PCA preserve exact zero curl, zero EPR, and exact LAP reversibility",
+      "claim": "Under orthogonal isometric coordinate rotations (kappa(G) == 1, grad G == 0) and isometric PCA projections of equilibrium gradient landscapes (omega=0), Euclidean curl (<=1.5e-4 analytical, 0.027 finite-sample), HHD rotational energy (0.0000), Euclidean EPR (7.9e-5), and Freidlin-Wentzell LAP loop area (2.5e-4) vanish to numerical floor.",
+      "triage_score": 0.4945,
+      "score_breakdown": {
+        "effect_norm": 0.2667,
+        "surprise": 0.15,
+        "falsifiability": 0.99,
+        "breadth": 0.85,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        0.0001
+      ],
+      "triage_rank": 10
+    }
+  ]
+}

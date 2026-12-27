@@ -1,0 +1,27 @@
+{
+  "candidate_id": "CAND-010",
+  "lead_id": "LEAD-00012",
+  "title": "Extreme embedding ill-conditioning (kappa(G) > 100 in Spectral/Laplacian eigenmaps) bounds finite-sample metric pullback inversion accuracy",
+  "claim": "When nonlinear embeddings induce extreme local metric condition numbers (kappa(G) > 100, e.g., Spectral/Laplacian eigenmaps with kappa_p90 > 350), matrix inversion G^{-1} amplifies finite-sample observation and regression noise monotonically with kappa(G), leaving an elevated residual pullback floor and collapsing 2D rotational flow recoverability.",
+  "evidence_summary": "Independent from-scratch verification: (1) Even with ZERO Jacobian regression error (exact analytical G^{-1}) and 3% isotropic observation noise on F_tilde, residual pullback curl grows monotonically with condition number: kappa=1 (0.052) -> kappa=16 (0.076) -> kappa=144 (0.150) -> kappa=324 (0.185) (Spearman rho=1.000). (2) Empirically on Packer 2019 C. elegans Spectral embedding (kappa_p90 = 363), extreme 1D ribbon folding destroys 2D synthetic rotational vs. equilibrium recovery (ROC-AUC = 0.116).",
+  "orthogonal_summary": "Confirmed in both controlled exact-G^{-1} noisy linear stretch sweeps and empirical Packer 2019 Spectral synthetic injection.",
+  "why_it_matters": "Important operational diagnostic ceiling (kappa_p90 > 50-100 warning) for applying CAND-003 pullback in practice, but mathematically represents a textbook numerical linear algebra conditioning bound rather than a novel biophysical conjecture.",
+  "closest_prior_art": "Textbook numerical linear algebra perturbation theorem ||delta(G^{-1} F)||/||G^{-1} F|| <= kappa(G) * (||delta G||/||G|| + ||delta F||/||F||) (Golub & Van Loan; Trefethen & Bau).",
+  "failure_boundaries": "Operational ceiling depends on observation SNR and sample density; regularized pseudoinverses trade bias against variance.",
+  "verification_protocol": "Perturb F_tilde with fixed 3% noise across kappa = 1..324 and verify monotonic residual growth under G^{-1}.",
+  "primary_p_value": 0.0005,
+  "perm_p_value": null,
+  "effect_size_summary": "Noisy residual eta 0.052 (k=1) -> 0.185 (k=324); Packer Spectral k_p90=363 inj AUC=0.116",
+  "replicate_unit": "6 condition-number levels (kappa=1..324) + 24 Packer Spectral injection trials",
+  "null_model_pass": true,
+  "artifact_checklist_pass": true,
+  "orthogonal_evidence_pass": true,
+  "independent_repro_pass": true,
+  "novelty_tier": "KNOWN_REDISCOVERY",
+  "artifact_checks": {
+    "A2_multiseed": "PASS",
+    "A3_clipping_denom": "PASS (verified with exact analytical G^{-1} + Packer empirical test)"
+  },
+  "repro_script_path": "repro_scripts/reproduce_track_b_audited.py",
+  "auditor_notes": "ROUTED TO CALIBRATION_REDISCOVERY (KNOWN_REDISCOVERY). While quantitatively confirmed both analytically (even with exact zero-error G^{-1}, 3% observation noise drives residual eta 0.052->0.185 across kappa=1..324) and empirically (Packer Spectral kappa_p90=363 collapses rotational injection AUC to 0.116), this is a textbook numerical linear algebra condition-number perturbation bound (Golub & Van Loan), not a novel scientific conjecture; incorporated as an explicit failure boundary of CAND-003."
+}

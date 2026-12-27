@@ -1,0 +1,29 @@
+{
+  "candidate_id": "CAND-005",
+  "lead_id": "LEAD-00007",
+  "title": "Standard scRNA-seq log1p normalization alone induces 41x phantom Euclidean curl in strictly detailed-balance discrete Gillespie GRNs",
+  "claim": "Even without UMAP or any dimensionality-reduction embedding, standard coordinate-wise log1p(n) scRNA-seq count transformation induces a spatially varying anisotropic metric G_log1p(y) = diag(e^{-2y1}, e^{-2y2}) that inflates exact discrete CME Kramers-Moyal Euclidean curl of a detailed-balance birth-death GRN 41x-63x.",
+  "evidence_summary": "RED-TEAM FALSIFICATION IN PRACTICAL scRNA-seq REGIMES: While the noise-free analytical Kramers-Moyal PDE limit of an exact Kolmogorov detailed-balance CME (cycle error 2.78e-16) does inflate curl 63.1x (0.00377 -> 0.23817, collapsing 39.6x to 0.00602), independent 8-seed Gillespie SSA Monte Carlo simulations (12,000 paired transitions/seed) with realistic scRNA-seq UMI capture thinning completely fail to show log1p-alone curl inflation or pullback recovery: p_cap=1.0 (raw 0.611 vs log1p 0.633, Wilcoxon p=0.231; pullback 0.680, p=0.680), Binomial p_cap=0.30 (raw 0.280 vs log1p 0.265, p=0.629; pullback 0.287, p=0.902), NB overdispersed r=3, p_cap=0.20 (raw 0.242 vs log1p 0.151, p=1.000; sparse-bin pullback undefined).",
+  "orthogonal_summary": "FAILS orthogonal stochastic SSA + realistic UMI thinning verification (holds ONLY in the infinite-cell exact Kramers-Moyal PDE limit).",
+  "why_it_matters": "Honest negative boundary: demonstrates that mild diagonal log1p metric anisotropy (kappa_D ~ 2.16-2.19) is practically undetectable below finite-sample UMI shot noise in real scRNA-seq.",
+  "closest_prior_art": "Trivial diagonal special case of CAND-001/CAND-003 with Jacobian J = diag(1/(n_1+1), 1/(n_2+1)).",
+  "failure_boundaries": "Completely masked by shot-noise differentiation variance across all realistic scRNA-seq UMI thinning regimes (p_cap = 0.15-0.30, NB r=3).",
+  "verification_protocol": "Run 8-seed Gillespie SSA with Binomial/NB UMI thinning (p_cap = 0.15-0.30) and compare raw vs log1p Euclidean curl and covariant pullback.",
+  "primary_p_value": 0.6289,
+  "perm_p_value": null,
+  "effect_size_summary": "Exact CME 63.1x, BUT realistic MC Gillespie + UMI thinning p=0.231-1.000 (0x effect)",
+  "replicate_unit": "8 independent Gillespie SSA Monte Carlo seeds per UMI thinning regime",
+  "null_model_pass": false,
+  "artifact_checklist_pass": false,
+  "orthogonal_evidence_pass": false,
+  "independent_repro_pass": true,
+  "novelty_tier": "ARTIFACT_OR_FALSE",
+  "artifact_checks": {
+    "A1_convergence": "PASS (exact CME limit)",
+    "A2_multiseed": "FAIL (8-seed MC Gillespie fails to replicate inflation or pullback recovery)",
+    "A6_scale_invariance": "FAIL (mild kappa_D ~ 2.2 swamped by finite-sample UMI shot noise)",
+    "A7_confounders": "FAIL (practical scRNA-seq UMI thinning + NB overdispersion reverses/erases effect)"
+  },
+  "repro_script_path": "repro_scripts/reproduce_track_b_audited.py",
+  "auditor_notes": "REJECTED (FAILS Gates 1, 2, 3, 5). Although the infinite-cell exact Kramers-Moyal PDE limit mathematically exhibits 63x curl inflation under log1p (a trivial diagonal special case of CAND-001), independent 8-seed Gillespie SSA + realistic scRNA-seq UMI thinning (Binomial 15-30% and NB r=3, 20%) proves zero statistically significant inflation (p=0.23-1.00) and pullback failure (p=0.68-0.90). Overclaimed for practical scRNA-seq regimes and redundant with CAND-001/CAND-003."
+}

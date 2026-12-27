@@ -1,0 +1,569 @@
+{
+  "larry": {
+    "clone_counts": {
+      "Neutrophil": 428,
+      "Monocyte": 391,
+      "Bipotent": 157
+    },
+    "baseline_raw_spring": {
+      "metrics": {
+        "Bipotent": {
+          "n": 157,
+          "lam_max": 0.11553953274179958,
+          "lam_min": 0.02325889348951494,
+          "trace": 0.13879842623131453,
+          "rms_r": 0.3713682267267864
+        },
+        "Neutrophil": {
+          "n": 428,
+          "lam_max": 0.22882623364234805,
+          "lam_min": 0.02750870642134441,
+          "trace": 0.25633494006369245,
+          "rms_r": 0.5057034967768452
+        },
+        "Monocyte": {
+          "n": 391,
+          "lam_max": 0.1591781157232007,
+          "lam_min": 0.04900616192084748,
+          "trace": 0.20818427764404818,
+          "rms_r": 0.4556883112789519
+        }
+      },
+      "rho": 0.5955579257331822,
+      "null": 1.003935697510614,
+      "perm_p": 0.000999000999000999
+    },
+    "compression_check": {
+      "median_r30": {
+        "Bipotent": 0.01759031983222078,
+        "Monocyte": 0.019159755312025326,
+        "Neutrophil": 0.0202082881848323
+      },
+      "r30_bipot_vs_unipot_p": 4.4266791945744144e-05,
+      "quantile_copula_rho": 0.6764371198338032,
+      "quantile_copula_perm_p": 0.001998001998001998,
+      "knn_hop_geodesic_ratio": 1.026326268833748,
+      "r30_norm_geodesic_ratio": 0.9264796788889605
+    },
+    "clone_size_and_within_clone": {
+      "median_n_d2": {
+        "Bipotent": 1.0,
+        "Monocyte": 1.0,
+        "Neutrophil": 1.0
+      },
+      "median_n_d46_nm": {
+        "Bipotent": 10.0,
+        "Monocyte": 3.0,
+        "Neutrophil": 2.0
+      },
+      "n_d2_mw_p": 0.3869821291884793,
+      "n_d46_mw_p": 1.225443105705114e-40,
+      "single_d2_cell_per_clone_rho_median": 0.5963318412163463,
+      "within_clone_d2_spread": {
+        "Bipotent": {
+          "n_clones": 56,
+          "median_pdist": 0.13049055505436238,
+          "mean_pdist": 0.17550033668608647
+        },
+        "Neutrophil": {
+          "n_clones": 138,
+          "median_pdist": 0.1611759411078329,
+          "mean_pdist": 0.22682570712601338
+        },
+        "Monocyte": {
+          "n_clones": 125,
+          "median_pdist": 0.16803513844423446,
+          "mean_pdist": 0.2392137044268976
+        }
+      },
+      "within_clone_d2_mw_p": 0.030792596936598627,
+      "eligible_nd46_ge2_rho": 0.6737363894576869,
+      "eligible_nd46_ge2_perm_p": 0.000999000999000999
+    },
+    "well_pop_stratified": [
+      {
+        "well": 0,
+        "starting_pop": "Lin-Kit+Sca1+",
+        "n": 525,
+        "n_bipot": 60,
+        "n_neut": 202,
+        "n_mono": 263,
+        "rho": 0.5937283709604427,
+        "perm_p": 0.017964071856287425
+      },
+      {
+        "well": 0,
+        "starting_pop": "Lin-Kit+Sca1-",
+        "n": 451,
+        "n_bipot": 97,
+        "n_neut": 226,
+        "n_mono": 128,
+        "rho": 0.7035579757907116,
+        "perm_p": 0.00998003992015968
+      },
+      {
+        "well": 0,
+        "starting_pop": "ALL",
+        "n": 976,
+        "n_bipot": 157,
+        "n_neut": 428,
+        "n_mono": 391,
+        "rho": 0.5955579257331822,
+        "perm_p": 0.001996007984031936
+      },
+      {
+        "well": -1,
+        "starting_pop": "Lin-Kit+Sca1+",
+        "n": 525,
+        "n_bipot": 60,
+        "n_neut": 202,
+        "n_mono": 263,
+        "rho": 0.5937283709604427,
+        "perm_p": 0.00998003992015968
+      },
+      {
+        "well": -1,
+        "starting_pop": "Lin-Kit+Sca1-",
+        "n": 451,
+        "n_bipot": 97,
+        "n_neut": 226,
+        "n_mono": 128,
+        "rho": 0.7035579757907116,
+        "perm_p": 0.00998003992015968
+      }
+    ],
+    "library_stratified": [
+      {
+        "library": "LK_d2",
+        "n": 149,
+        "counts": {
+          "Neutrophil": 63,
+          "Monocyte": 53,
+          "Bipotent": 33
+        },
+        "rho": 0.660953708135726,
+        "perm_p": 0.14570858283433133
+      },
+      {
+        "library": "LSK_d2_1",
+        "n": 178,
+        "counts": {
+          "Monocyte": 86,
+          "Neutrophil": 69,
+          "Bipotent": 23
+        },
+        "rho": 0.4767124913077236,
+        "perm_p": 0.05389221556886228
+      },
+      {
+        "library": "LSK_d2_2",
+        "n": 214,
+        "counts": {
+          "Monocyte": 114,
+          "Neutrophil": 81,
+          "Bipotent": 19
+        },
+        "rho": 1.028556568809726,
+        "perm_p": 0.45109780439121755
+      },
+      {
+        "library": "LSK_d2_3",
+        "n": 129,
+        "counts": {
+          "Monocyte": 60,
+          "Neutrophil": 51,
+          "Bipotent": 18
+        },
+        "rho": 0.5333720203030903,
+        "perm_p": 0.1277445109780439
+      },
+      {
+        "library": "d2_1",
+        "n": 108,
+        "counts": {
+          "Neutrophil": 58,
+          "Monocyte": 28,
+          "Bipotent": 22
+        },
+        "rho": 0.8673588394199101,
+        "perm_p": 0.31736526946107785
+      },
+      {
+        "library": "d2_2",
+        "n": 103,
+        "counts": {
+          "Neutrophil": 49,
+          "Monocyte": 30,
+          "Bipotent": 24
+        },
+        "rho": 0.8503288223596664,
+        "perm_p": 0.29141716566866266
+      },
+      {
+        "library": "d2_3",
+        "n": 95,
+        "counts": {
+          "Neutrophil": 57,
+          "Monocyte": 20,
+          "Bipotent": 18
+        },
+        "rho": 0.6134126466314539,
+        "perm_p": 0.059880239520958084
+      }
+    ],
+    "maturity_matching": {
+      "mat_quartile_bins": [
+        {
+          "mat_bin": 0,
+          "n": 244,
+          "n_bipot": 33,
+          "n_neut": 98,
+          "n_mono": 113,
+          "rho_2d": 0.9674920304091722,
+          "p_2d": 0.48951048951048953,
+          "rho_trans": 0.9505157955599006,
+          "p_trans": 0.5054945054945055
+        },
+        {
+          "mat_bin": 1,
+          "n": 244,
+          "n_bipot": 41,
+          "n_neut": 99,
+          "n_mono": 104,
+          "rho_2d": 0.22089884365341492,
+          "p_2d": 0.000999000999000999,
+          "rho_trans": 0.21353694660363692,
+          "p_trans": 0.000999000999000999
+        },
+        {
+          "mat_bin": 2,
+          "n": 244,
+          "n_bipot": 52,
+          "n_neut": 97,
+          "n_mono": 95,
+          "rho_2d": 0.7633680583688183,
+          "p_2d": 0.15584415584415584,
+          "rho_trans": 0.7356887820196067,
+          "p_trans": 0.13386613386613386
+        },
+        {
+          "mat_bin": 3,
+          "n": 244,
+          "n_bipot": 31,
+          "n_neut": 134,
+          "n_mono": 79,
+          "rho_2d": 0.4585208802868128,
+          "p_2d": 0.001998001998001998,
+          "rho_trans": 0.4542454894073075,
+          "p_trans": 0.015984015984015984
+        }
+      ],
+      "match_1to1_mat_only_rho": 0.9165265262949093,
+      "match_1to1_mat_only_p": 0.24375624375624375,
+      "match_1to1_mat_and_size_rho": 0.7753182165258145,
+      "match_1to1_mat_and_size_p": 0.016983016983016984
+    },
+    "boundary_conditioning_null": {
+      "binomial_iid": {
+        "sim_bipot_frac": 0.5498852459016393,
+        "sim_rho_2d_median": 0.6299473928888064,
+        "sim_rho_2d_ci90": [
+          0.5811559745401088,
+          0.6847369842797614
+        ],
+        "p_real_lt_smooth_logistic_null_2d": 0.1157684630738523,
+        "sim_rho_trans_median": 0.5224908753408587,
+        "p_real_lt_smooth_logistic_null_trans": 0.3972055888223553
+      },
+      "betabinom_matched": {
+        "sim_bipot_frac": 0.4032889344262295,
+        "real_bipot_frac": 0.16086065573770492,
+        "sim_rho_2d_median": 0.6473083591971907,
+        "sim_rho_2d_ci90": [
+          0.5876493943863108,
+          0.723688873825383
+        ],
+        "real_rho_2d": 0.5955579257331822,
+        "p_real_lt_smooth_logistic_null_2d": 0.07385229540918163,
+        "sim_rho_trans_median": 0.5123895481823757,
+        "real_rho_trans": 0.5133563826518494,
+        "p_real_lt_smooth_logistic_null_trans": 0.5149700598802395
+      },
+      "pitchfork_counterexample": {
+        "bipot_frac": 0.731,
+        "var_x": {
+          "Bipotent": 0.1659407977215813,
+          "Neutrophil": 0.11294862780779578,
+          "Monocyte": 0.10512119650479367
+        },
+        "rho_x": 1.521905181009506,
+        "rho_2d": 1.5151725336610182,
+        "naive_perm_p": 1.0
+      }
+    },
+    "unconditional_maturity_profile": [
+      {
+        "mat_bin": 0,
+        "n_cells": 4263,
+        "mat_mean": -0.4132786999669612,
+        "trans_var": 0.40648234083698515,
+        "lam_max_2d": 0.4156109589469993,
+        "median_r30": 0.02464203424555266
+      },
+      {
+        "mat_bin": 1,
+        "n_cells": 4262,
+        "mat_mean": -0.20326860733299074,
+        "trans_var": 0.23281719829492295,
+        "lam_max_2d": 0.23287571274833382,
+        "median_r30": 0.014160959193122765
+      },
+      {
+        "mat_bin": 2,
+        "n_cells": 4263,
+        "mat_mean": -0.0862185489020355,
+        "trans_var": 0.13918352311916635,
+        "lam_max_2d": 0.1392130260280599,
+        "median_r30": 0.015873187342486095
+      },
+      {
+        "mat_bin": 3,
+        "n_cells": 4262,
+        "mat_mean": 0.0679643839887367,
+        "trans_var": 0.15062745468824282,
+        "lam_max_2d": 0.15082408914460432,
+        "median_r30": 0.016657536535955447
+      },
+      {
+        "mat_bin": 4,
+        "n_cells": 4262,
+        "mat_mean": 0.30184333843710626,
+        "trans_var": 0.054071635354174634,
+        "lam_max_2d": 0.054130045784052554,
+        "median_r30": 0.01797052181600671
+      },
+      {
+        "mat_bin": 5,
+        "n_cells": 4263,
+        "mat_mean": 0.847349164782674,
+        "trans_var": 0.13388181467557816,
+        "lam_max_2d": 0.13403382065150488,
+        "median_r30": 0.03470540387510665
+      }
+    ]
+  },
+  "celegans": {
+    "raw": {
+      "n_windows": 37,
+      "spearman_time_lam": [
+        0.7672704891673666,
+        3.031760888945639e-08
+      ],
+      "spearman_time_IC": [
+        0.6583969770304751,
+        9.446322110337183e-06
+      ],
+      "spearman_umi_IC": [
+        -0.7230915125651967,
+        4.3027051993611056e-07
+      ],
+      "partial_spearman_time_IC_given_umi": [
+        0.37610402775058777,
+        0.02177970322445739
+      ],
+      "partial_spearman_time_lam_given_umi": [
+        0.6388003221806956,
+        2.0919112232043626e-05
+      ],
+      "partial_spearman_time_lam_given_nct": [
+        0.6081803921095892,
+        6.523141642902174e-05
+      ]
+    },
+    "umi500_downsampled": {
+      "n_windows": 37,
+      "spearman_time_lam": [
+        0.7503639195513956,
+        8.9219475549118e-08
+      ],
+      "spearman_time_IC": [
+        0.6659509762205899,
+        6.845837960191534e-06
+      ],
+      "spearman_orig_umi_IC": [
+        -0.720483641536273,
+        4.953301040922609e-07
+      ]
+    },
+    "within_celltype": [
+      {
+        "celltype": "ADF",
+        "n": 170,
+        "lam_early": 31.961854400712674,
+        "lam_late": 48.96899405247074,
+        "ratio_late_early": 1.532107412746954
+      },
+      {
+        "celltype": "ADF_AWB",
+        "n": 102,
+        "lam_early": 21.06504195966859,
+        "lam_late": 25.477507120253524,
+        "ratio_late_early": 1.209468614827974
+      },
+      {
+        "celltype": "ADL",
+        "n": 477,
+        "lam_early": 48.358032912061546,
+        "lam_late": 30.197359357942666,
+        "ratio_late_early": 0.6244538402307672
+      },
+      {
+        "celltype": "ADL_parent",
+        "n": 148,
+        "lam_early": 6.402045505783633,
+        "lam_late": 10.0677121281554,
+        "ratio_late_early": 1.5725774081206059
+      },
+      {
+        "celltype": "AFD",
+        "n": 326,
+        "lam_early": 48.45001642146462,
+        "lam_late": 28.766768506970692,
+        "ratio_late_early": 0.593741150812619
+      },
+      {
+        "celltype": "ASE",
+        "n": 205,
+        "lam_early": 21.731579212052143,
+        "lam_late": 28.992463709402855,
+        "ratio_late_early": 1.3341167444160658
+      },
+      {
+        "celltype": "ASE_parent",
+        "n": 149,
+        "lam_early": 12.333515228593495,
+        "lam_late": 16.66934674347166,
+        "ratio_late_early": 1.3515487218782654
+      },
+      {
+        "celltype": "ASG",
+        "n": 173,
+        "lam_early": 41.30727200398528,
+        "lam_late": 33.51576013415821,
+        "ratio_late_early": 0.8113767505858204
+      },
+      {
+        "celltype": "ASG_AWA",
+        "n": 99,
+        "lam_early": 27.290182613439306,
+        "lam_late": 31.64139393600415,
+        "ratio_late_early": 1.159442367396327
+      },
+      {
+        "celltype": "ASH",
+        "n": 345,
+        "lam_early": 40.96793666003232,
+        "lam_late": 39.8401838972853,
+        "ratio_late_early": 0.9724723074997517
+      },
+      {
+        "celltype": "ASI",
+        "n": 212,
+        "lam_early": 32.93399020749624,
+        "lam_late": 30.49890935626381,
+        "ratio_late_early": 0.9260617727797171
+      },
+      {
+        "celltype": "ASI_parent",
+        "n": 187,
+        "lam_early": 21.819610381490083,
+        "lam_late": 19.01916127594519,
+        "ratio_late_early": 0.871654486190067
+      },
+      {
+        "celltype": "ASJ",
+        "n": 320,
+        "lam_early": 39.428377296204644,
+        "lam_late": 40.64040359730329,
+        "ratio_late_early": 1.0307399488442888
+      },
+      {
+        "celltype": "ASK",
+        "n": 233,
+        "lam_early": 31.31119403690555,
+        "lam_late": 35.34404342418323,
+        "ratio_late_early": 1.1287989650769716
+      },
+      {
+        "celltype": "ASK_parent",
+        "n": 150,
+        "lam_early": 11.650821103446475,
+        "lam_late": 21.154100244626505,
+        "ratio_late_early": 1.8156746255737142
+      },
+      {
+        "celltype": "AUA",
+        "n": 98,
+        "lam_early": 22.740917825716977,
+        "lam_late": 38.25476704259713,
+        "ratio_late_early": 1.6821997834817395
+      },
+      {
+        "celltype": "AWA",
+        "n": 236,
+        "lam_early": 41.9181876650492,
+        "lam_late": 52.17453859112733,
+        "ratio_late_early": 1.2446754379753333
+      },
+      {
+        "celltype": "AWB",
+        "n": 212,
+        "lam_early": 42.20694814863181,
+        "lam_late": 48.770131292633195,
+        "ratio_late_early": 1.155500064133733
+      },
+      {
+        "celltype": "AWC",
+        "n": 309,
+        "lam_early": 35.82228537925195,
+        "lam_late": 30.73432397635416,
+        "ratio_late_early": 0.8579665884230627
+      },
+      {
+        "celltype": "NA",
+        "n": 1305,
+        "lam_early": 19.12740425102325,
+        "lam_late": 28.87582277912452,
+        "ratio_late_early": 1.5096571599661655
+      },
+      {
+        "celltype": "Neuroblast_ADF_AWB",
+        "n": 131,
+        "lam_early": 7.619571247128491,
+        "lam_late": 17.27923070949597,
+        "ratio_late_early": 2.2677431772828185
+      },
+      {
+        "celltype": "Neuroblast_AFD_RMD",
+        "n": 147,
+        "lam_early": 15.029403907580107,
+        "lam_late": 16.481683330712407,
+        "ratio_late_early": 1.0966292097852157
+      },
+      {
+        "celltype": "Neuroblast_ASG_AWA",
+        "n": 142,
+        "lam_early": 13.483121294362626,
+        "lam_late": 11.433351746990521,
+        "ratio_late_early": 0.8479751459160183
+      },
+      {
+        "celltype": "Neuroblast_ASJ_AUA",
+        "n": 123,
+        "lam_early": 13.62245907396765,
+        "lam_late": 20.427807582395236,
+        "ratio_late_early": 1.4995682843659646
+      }
+    ]
+  }
+}

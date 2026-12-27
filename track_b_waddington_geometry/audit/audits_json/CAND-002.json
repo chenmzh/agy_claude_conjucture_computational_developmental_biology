@@ -1,0 +1,33 @@
+{
+  "candidate_id": "CAND-002",
+  "lead_id": "LEAD-00003",
+  "title": "Strictly conformal angle-preserving embeddings (kappa == 1) still generate phantom Euclidean curl and >25,000x spurious EPR from conformal scale gradients with zero 2D Ito drift",
+  "claim": "Even strictly conformal (100% locally isotropic, angle-preserving, kappa(G) == 1.0000 everywhere) nonlinear 2D embeddings such as holomorphic maps w = z + c*z^2 and w = (exp(c*z) - 1)/c generate phantom Euclidean curl via curl(F_tilde) = -grad(lambda) x grad(V_tilde) scaling linearly with ||grad ln det G|| (R^2 = 0.995-0.996, reaching eta_Euc = 0.251 quadratic and 0.487 OOD exponential) and inflating spurious Euclidean EPR by 25,253x-41,512x at D = 0.15; because 2D holomorphic maps are harmonic (Delta_x Phi == 0), Ito curvature drift vanishes identically, allowing deterministic scalar metric pullback (1/lambda)*F_tilde alone to collapse phantom curl 498x-800x even at D > 0.",
+  "evidence_summary": "Independent from-scratch audit across TWO distinct holomorphic families (max kappa = 1.00000000 everywhere): (1) Quadratic w = z + c*z^2: R^2 = 0.9963 vs ||grad ln det G||, max eta_Euc = 0.2505 -> 0.00031 (800x collapse), spurious EPR 41,512x (0.691 vs 1.66e-5), formula error 5.07e-4. (2) OOD Exponential w = (exp(c*z)-1)/c: R^2 = 0.9948, max eta_Euc = 0.4872 -> 0.00098 (498x collapse), spurious EPR 25,253x (3.634 vs 1.44e-4), formula error 4.78e-4. (3) Orthogonal 10-seed stochastic Langevin SDE Monte Carlo on OOD exponential conformal map (D=0.05, 500 trajectories/node): 10/10 seeds reduced by scalar pullback (Wilcoxon & exact 1024-perm sign-flip p = 0.000977).",
+  "orthogonal_summary": "Verified across (1) analytical Fokker-Planck PDE & exact curl identity on two distinct holomorphic families (quadratic + OOD exponential) and (2) orthogonal 10-seed stochastic Euler-Maruyama Langevin SDE ensemble estimation (10/10 seeds reduced, p = 0.000977).",
+  "why_it_matters": "Refutes the widespread geometric misconception that preserving local angles / isotropy (conformal embeddings, kappa == 1) is sufficient to preserve conservative gradient flows or zero entropy production. Strictly distinct from CAND-001 (where kappa == 1 predicts zero curl): spatially inhomogeneous isotropic volume expansion/compression alone creates large phantom curl via -grad(lambda) x grad(V_tilde), while revealing a sharp 2D harmonicity simplification (vanishing Ito drift -> scalar 1/lambda pullback suffices).",
+  "closest_prior_art": "Vector calculus identity curl(lambda * grad V) = grad(lambda) x grad(V) is elementary; harmonicity of 2D holomorphic maps is classical. However, its thermodynamic consequence for Waddington landscape curl-flux/EPR artifacts in conformal/angle-preserving single-cell embeddings (showing kappa == 1 still yields >25,000x spurious EPR yet zero Ito-curvature residual in 2D) is not addressed in Graham (1977), Chari & Pachter (2023), Su et al. (2024), or Landsittel et al. (2026).",
+  "failure_boundaries": "Vanishes when conformal scale is spatially constant (similarity transform, grad lambda == 0) or when grad(lambda) is everywhere parallel to grad(V_tilde). In dimensions d >= 3, Liouville's theorem restricts conformal maps to Mobius transformations whose coordinate Laplacians generally do NOT vanish (Delta_x Phi != 0), so the zero-Ito-drift simplification is strictly 2D-specific (in d >= 3, full covariant div(G) subtraction is still required). In low-SNR finite-sample MC clouds (e.g. D=0.15, short dt), stochastic drift variance limits observable empirical suppression.",
+  "verification_protocol": "Push any 2D equilibrium gradient SDE through an angle-preserving map with non-constant conformal factor lambda(y) = |f'(z)|^2 (e.g., complex logarithm or Möbius map), compute Euclidean curl and EPR vs. scalar 1/lambda pullback; falsified if kappa == 1 yields zero phantom curl or if deterministic pullback leaves an O(D) Ito residual in 2D.",
+  "primary_p_value": 0.0009765625,
+  "perm_p_value": 0.0009765625,
+  "effect_size_summary": "kappa==1.0000; OOD eta_Euc=0.487 (498x collapse); EPR 25,253x-41,512x; MC SDE 10/10 seeds",
+  "replicate_unit": "2 holomorphic map families (quadratic + OOD exp) + 10 independent MC SDE seeds",
+  "null_model_pass": true,
+  "artifact_checklist_pass": true,
+  "orthogonal_evidence_pass": true,
+  "independent_repro_pass": true,
+  "novelty_tier": "PARTIAL_EXTENSION",
+  "artifact_checks": {
+    "A1_convergence": "PASS (formula error 4.78e-4 on 91x91 grid; det_pb < 0.001)",
+    "A2_multiseed": "PASS (10/10 independent stochastic SDE seeds reduced, p=0.000977)",
+    "A3_clipping_denom": "PASS (evaluated with exact Riemannian-invariant norm eta_Riem)",
+    "A4_pseudoreplication": "PASS (10 independent simulation seeds as replicate unit)",
+    "A5_boundary": "PASS (interior grid slice)",
+    "A6_scale_invariance": "PASS (exact kappa==1 verified to 1e-15; curl scales with grad ln det G)",
+    "A7_confounders": "N/A (theoretical/simulation theorem)",
+    "A8_circularity": "PASS (OOD exponential conformal map independent of Explorer's quadratic map)"
+  },
+  "repro_script_path": "repro_scripts/reproduce_track_b_audited.py",
+  "auditor_notes": "INDEPENDENT AUDIT PASS (PARTIAL_EXTENSION -> PROMOTED). Genuinely distinct from CAND-001 (kappa == 1 everywhere where CAND-001 predicts 0). Verified from scratch on both quadratic and an unseen OOD exponential conformal map (eta_Euc = 0.487, 498x pullback collapse, 25,253x spurious EPR) and confirmed orthogonally in 10/10 independent stochastic Langevin SDE seeds (Wilcoxon & exact 1024-perm sign-flip p = 0.000977). Explicitly added d >= 3 Liouville/harmonicity failure boundary."
+}

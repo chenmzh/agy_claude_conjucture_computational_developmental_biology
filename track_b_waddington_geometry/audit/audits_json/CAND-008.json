@@ -1,0 +1,27 @@
+{
+  "candidate_id": "CAND-008",
+  "lead_id": "LEAD-00010",
+  "title": "[Calibration Control] Orthogonal isometric rotations and isometric PCA preserve exact zero curl, zero EPR, and exact LAP reversibility",
+  "claim": "Under orthogonal isometric coordinate rotations (kappa(G) == 1, grad G == 0) and isometric PCA projections of equilibrium gradient landscapes (omega = 0), Euclidean curl, HHD rotational energy, Euclidean EPR, and Freidlin-Wentzell LAP loop area vanish identically to numerical discretization floor.",
+  "evidence_summary": "Independent from-scratch verification: orthogonal 2D rotations (0, 23, 37, 45, 71 deg) yield max eta_Euc = 7.86e-5 (37 deg: 3.98e-5), Dirichlet HHD rotational energy <= 3.84e-9, and Euclidean/Riemannian Freidlin-Wentzell LAP loop area = 1.6e-4.",
+  "orthogonal_summary": "Verified independently in continuum grid curl/HHD, variational Freidlin-Wentzell LAP solver, and orthogonal rotation sweeps.",
+  "why_it_matters": "Positive calibration / specificity control confirming the blind discovery pipeline produces exact zero false-positive curl, HHD rotation, and LAP hysteresis under true isometries.",
+  "closest_prior_art": "Textbook Euclidean O(n) rotational invariance of gradient fields, Helmholtz-Hodge decomposition, and Freidlin-Wentzell action.",
+  "failure_boundaries": "Holds strictly for orthogonal isometries (J^T J = I); breaks down immediately upon anisotropic scaling (CONJ-001) or spatially varying conformal scaling (CONJ-002).",
+  "verification_protocol": "Apply any orthogonal matrix Q (Q^T Q = I) to a conservative gradient system and verify eta_Euc, HHD rot, and LAP area vanish to O(h^2).",
+  "primary_p_value": 0.0001,
+  "perm_p_value": null,
+  "effect_size_summary": "eta_Euc = 3.98e-5; HHD rot = 1.06e-9; LAP area = 1.6e-4",
+  "replicate_unit": "5 orthogonal rotation angles + LAP solver control",
+  "null_model_pass": true,
+  "artifact_checklist_pass": true,
+  "orthogonal_evidence_pass": true,
+  "independent_repro_pass": true,
+  "novelty_tier": "KNOWN_REDISCOVERY",
+  "artifact_checks": {
+    "A1_convergence": "PASS (numerical floor <= 7.9e-5)",
+    "A6_scale_invariance": "PASS (exact O(2) invariance)"
+  },
+  "repro_script_path": "repro_scripts/reproduce_track_b_audited.py",
+  "auditor_notes": "VERIFIED POSITIVE CALIBRATION CONTROL -> CALIBRATION_REDISCOVERY. Independently verified from scratch (eta_Euc=3.98e-5, HHD rot=1.06e-9, LAP area=1.6e-4)."
+}

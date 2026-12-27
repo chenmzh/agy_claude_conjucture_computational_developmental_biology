@@ -1,0 +1,102 @@
+{
+  "CAND-001": {
+    "R_H": 31.310885432098747,
+    "r2_exact_law": 0.9999999770766355,
+    "max_abs_err": 6.16059491537202e-05,
+    "eta_k1": 7.536046228028504e-16,
+    "eta_k16": 0.5447722124777652,
+    "eta_k100": 0.8638743437631723,
+    "hhd_rot_k16": 0.12146133456324247,
+    "epr_inflation_k9": 144798.55172249457
+  },
+  "CAND-002": {
+    "analytical_maps": {
+      "quadratic": {
+        "max_kappa": 1.0,
+        "r2_linear": 0.9962781487781813,
+        "max_eta_euc": 0.25049861064271584,
+        "det_pb_at_max": 0.0003129596604700743,
+        "suppression_x": 800.4182081053507,
+        "epr_inflation_x": 41511.877087457855
+      },
+      "ood_exponential": {
+        "max_kappa": 1.0,
+        "r2_linear": 0.9947643187939602,
+        "max_eta_euc": 0.48719033448028065,
+        "det_pb_at_max": 0.0009785948113208605,
+        "suppression_x": 497.8468400243145,
+        "epr_inflation_x": 25253.37729245839
+      }
+    },
+    "orthogonal_mc_sde_10seeds": {
+      "med_eta_euc": 0.553688652130014,
+      "med_eta_det_pb": 0.47082179813864455,
+      "suppression_x": 1.1760047098901893,
+      "wilcoxon_p": 0.0009765625,
+      "frac_reduced": "10/10"
+    }
+  },
+  "CAND-003": {
+    "denom_theorem_k256_true_rot": 0.41708298055992926,
+    "denom_theorem_k256_naive_pb_bug": 0.03221720138398175,
+    "denom_theorem_k256_riem_pb_exact": 0.41708298055992926,
+    "ood_exptrig_ito_linear_r2": 0.9999998471596311,
+    "ood_exptrig_grid61_cov_riem": 0.0002120733400504962,
+    "ood_exptrig_grid121_cov_riem": 5.174659476864554e-05,
+    "ood_exptrig_grid_conv_ratio": 4.098305231458368,
+    "ood_exptrig_rot08_preserved": 0.4094008832542555,
+    "larry_warped_n_transitions": 4593,
+    "larry_warped_raw": 0.8861113799674962,
+    "larry_warped_riem_pb": 0.6874539166553753,
+    "larry_warped_swap_pi2": 0.9863435420615447,
+    "larry_8fold_wilcoxon_raw_p": 0.00390625,
+    "larry_8fold_wilcoxon_swap_p": 0.00390625,
+    "larry_1000perm_shuffle_p": 0.000999000999000999
+  },
+  "CAND-004": {
+    "euc_area_N40": 0.13631345444001775,
+    "riem_area_N40": 0.0002054863751624411,
+    "euc_area_N80": 0.13680444649973247,
+    "riem_area_N80": 3.6785831334194675e-05,
+    "N40_to_N80_rel_diff": 0.003601933952387517,
+    "suppression_N80_x": 3718.9439938676715,
+    "euc_area_T12": 0.09101970987883393,
+    "riem_area_T12": 0.0002598282745998419,
+    "genuine_om12_riem_area": 0.447112078120465,
+    "tpe_n_fwd": 96,
+    "tpe_n_rev": 88,
+    "tpe_true_warped_area": 0.008399636159957579
+  },
+  "CAND-006": {
+    "n_runs": 38,
+    "roc_auc_all_incl_ghost_trap": 1.0,
+    "mw_p": 2.001862199364778e-07,
+    "perm_p_1000": 0.000999000999000999,
+    "global_delta_med": 2.4925876352166605,
+    "nonglobal_delta_med": -2.395186669772203,
+    "coupled_2x_dt_rel_diff": 0.0013385220504303942
+  },
+  "CAND-007_FALSIFIED": {
+    "larry_1to1_maturity_matched_rho": 0.9165265262949093,
+    "larry_1to1_maturity_matched_p": 0.24375624375624375,
+    "larry_n718_real_rho": 0.6737363894576869,
+    "larry_n718_smooth_logistic_null_med": 0.7409813166813621,
+    "larry_n718_vs_smooth_logistic_p": 0.1968031968031968
+  },
+  "CAND-008_CAL": {
+    "iso_rot_eta": 3.9813502657802486e-05,
+    "iso_rot_hhd": 1.061279031164957e-09
+  },
+  "CAND-009_CAL": {
+    "pitchfork_lam_ratio_med": 5.142303627019978,
+    "pitchfork_ic_ratio_med": 1.5590353055560926,
+    "fold_lam_ratio_med": 5.174588464895609,
+    "fold_ic_ratio_med": 4.111578671614357
+  },
+  "CAND-010_CAL": {
+    "k1": 0.052267015021756014,
+    "k16": 0.07632950510224729,
+    "k144": 0.15042260701514026,
+    "k324": 0.18477061757309063
+  }
+}

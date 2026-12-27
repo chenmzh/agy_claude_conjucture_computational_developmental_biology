@@ -1,0 +1,19 @@
+{
+  "title": "Directed Cycle-to-Cycle Amplitude-to-Next-Period Coupling Diagnoses Intrinsic Positive Isochron Shear in Single Zebrafish PSM Cells",
+  "domain": "segmentation_clock",
+  "entity_key": "zebrafish_single_cell_her1_causal_shear",
+  "phenomenon_type": "directed_amplitude_to_next_period_lag",
+  "tier": "T2_EMPIRICAL_REAUDIT",
+  "claim": "In N=147 isolated zebrafish Her1-YFP PSM cells across 4 independent experimental days (Webb et al. 2016, verified avg-bkg=sub triplets), oscillation amplitude in cycle k strongly predicts the period of the subsequent cycle k+1 (median rho(A_k, T_{k+1})=+0.300, Wilcoxon p=2.39e-9, n=1000 perm p=0.001) while the reverse lag is null (rho(T_k, A_{k+1})=+0.090, p=0.069), yielding a directed causal asymmetry AT-TA=+0.338 (p=2.29e-4, perm p=0.001) that survives first-differencing to remove rundown trends (r(dA_k, dT_{k+1})=+0.205, p=6.62e-5) and exceeds linear damped AR(2) surrogates (AT-TA=-0.051), providing cross-species single-cell confirmation of positive shear (q > 0).",
+  "evidence_summary": "Replicates across all 4 independent days (250112, 251012, 280711, 070312): same-cycle rho=+0.271..+0.424, lagged AT=+0.200..+0.582, first-differenced dA-dT=+0.079..+0.162; beats matched AR(2) linear null (MWU p=0.0108 on AT, AR(2) asym=-0.051 vs obs +0.338); consistent in sign with mouse CTRL explants (Sanchez 2022, between-explant rho=+0.323, p=3.54e-4).",
+  "effect_size": 1.65,
+  "p_value": 2.39e-09,
+  "surprise_score": 0.88,
+  "falsifiability_score": 0.9,
+  "breadth_score": 0.85,
+  "source_files": [
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/webb2016_per_cell.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/webb2016_per_cycle.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/control1_webb_lagged_shear.csv"
+  ]
+}

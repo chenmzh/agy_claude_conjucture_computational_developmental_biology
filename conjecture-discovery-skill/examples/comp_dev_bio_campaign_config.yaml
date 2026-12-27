@@ -1,0 +1,34 @@
+campaign_blueprint:
+  name: "Computational Developmental Biology — Dual-Track Conjecture Discovery"
+  domain: "computational_developmental_biology"
+  methodology: "Hardened Claude Conjectures (3-Tier Exploration + 5-Gate Programmatic Red-Team Funnel)"
+  excluded_prior_tracks:
+    - "2D/3D epithelial discrete graph Laplacian vs finite-volume Turing polarity inversion (already completed)"
+    - "2D Voronoi single-morphogen jamming mechanochemical phase transition (already completed)"
+
+wave0_parallel_literature_swarm:
+  subagents:
+    - role: "Morphogen Gradient & Scaling Scout"
+      focus: "Positional information bounds, gradient scaling (expansion-repression, antiparallel, Bicoid/Dpp/Shh), precision-energy trade-offs, noise buffering"
+    - role: "Cell Fate & Waddington Landscape Scout"
+      focus: "GRN multistability, bifurcation geometry (fold/pitchfork/heteroclinic), lineage-trajectory identifiability, developmental canalization, scRNA-seq / imaging fate datasets"
+    - role: "Differentiable & Inverse Morphogenesis Scout"
+      focus: "Sloppy models / Fisher Information spectra in developmental models, minimal mesoscopic assembly complexity, inverse design ill-conditioning"
+    - role: "Decentralized NCA & Regenerative Topology Scout"
+      focus: "Neural cellular automata, dynamic cytoneme / long-range graph morphogenesis, self-healing ablation phase transitions, collective error correction"
+    - role: "Developmental Clocks & Wave Coupling Scout"
+      focus: "Somitogenesis segmentation clocks, delay-coupled oscillator phase waves, tissue growth/advection/shear coupling, cell-division dephasing"
+    - role: "Open Developmental Dataset Scout"
+      focus: "Directly downloadable, unauthenticated CC-BY/CC0/MIT public datasets (Zenodo, Figshare, BioImage Archive, GitHub, GEO) for external empirical validation"
+
+three_tier_exploration:
+  tier1_blind_scan: "Strip species/textbook motif labels; systematically scan dimensionless parameter/topology/data windows for scale anomalies, phase flips, or unexpected scaling laws"
+  tier2_cross_study_reaudit: "Re-analyze public multi-replicate empirical developmental datasets across cohorts/embryos/timepoints under strict replicate-level inference"
+  tier3_custom_probes: "Synthesize fast diagnostic detectors (e.g., analytical perturbation indices, spectral/information probes, bifurcation classifiers) to re-sweep the entire archive"
+
+five_hard_gates:
+  gate1_null_model: "Structure-preserving permutation/surrogate null (n >= 1000) AND campaign-wide BH-FDR q < 0.05"
+  gate2_artifact_audit: "2x dt/grid convergence, multi-seed stability, zero-clipping, pseudoreplication check, boundary cropping, confounder ablation"
+  gate3_orthogonal_evidence: ">= 2 independent mathematical engines AND/OR held-out real biological cohort"
+  gate4_independent_repro: "Verified one-click standalone script executed by Zero-Trust Red-Team Auditor"
+  gate5_novelty_check: "Targeted literature verification separating NOVEL, PARTIAL_EXTENSION, CALIBRATION_REDISCOVERY, and ARTIFACT_OR_FALSE"

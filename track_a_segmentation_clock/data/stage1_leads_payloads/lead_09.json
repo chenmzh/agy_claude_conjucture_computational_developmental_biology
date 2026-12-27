@@ -1,0 +1,18 @@
+{
+  "title": "Increased Periodic Forcing Strength Monotonically Widens the 1:1 Arnold Tongue and Enhances Phase-Locking Precision (Calibration Control)",
+  "domain": "segmentation_clock",
+  "entity_key": "arnold_tongue_forcing_dose_response",
+  "phenomenon_type": "textbook_arnold_tongue_widening",
+  "tier": "T2_EMPIRICAL_REAUDIT",
+  "claim": "Increasing periodic DAPT forcing concentration in mouse PSM explants (0.5D -> 1.0D -> 2.0D at T_drive=130 and 170 min; Sanchez et al. 2022) and forcing amplitude F in Engines 1-3 monotonically increases per-explant phase-locking value (PLV: 0.836 -> 0.917 -> 0.967 at 130m; 0.955 -> 0.967 at 170m) and widens the 1:1 Arnold tongue (classical Pikovsky 2001 / Sanchez 2022 calibration law).",
+  "evidence_summary": "Verified empirically across Sanchez 2022 DAPT concentrations (0.5D, 1.0D, 2.0D) and in Engines 1-3 across forcing eps/F sweeps.",
+  "effect_size": 1.8,
+  "p_value": 1e-05,
+  "surprise_score": 0.15,
+  "falsifiability_score": 0.9,
+  "breadth_score": 0.85,
+  "source_files": [
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/sanchez2022_per_explant.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine1_phase_arnold_tongue.csv"
+  ]
+}

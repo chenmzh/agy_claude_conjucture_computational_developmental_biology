@@ -1,0 +1,199 @@
+{
+  "sanchez2022": {
+    "n_explants_total": 505,
+    "T0_early_2D_ctrl": 138.75,
+    "T0_late_2D_ctrl": 140.0,
+    "ctrl_drift_median_min": 1.0,
+    "ctrl_drift_p": 0.9771376226015954,
+    "tongue_2D": [
+      {
+        "t_drive": 120,
+        "n_dapt": 14,
+        "n_ctrl": 14,
+        "T_obs_wav": 128.0,
+        "T_obs_hilb": 128.20979763612354,
+        "err_signed": 8.0,
+        "plv_dapt": 0.8846360470711927,
+        "plv_ctrl": 0.4604235341296794,
+        "R850_dapt": 0.7675343154449605,
+        "R850_ctrl": 0.10681003747213487,
+        "amp_ratio_dapt": 0.6896197997504142,
+        "amp_ratio_ctrl": 1.334363556263611,
+        "wamp_ratio_dapt": 0.6350106047993663,
+        "wamp_ratio_ctrl": 1.2954339095479606,
+        "amp_mwu_p": 0.050846095833897806
+      },
+      {
+        "t_drive": 130,
+        "n_dapt": 39,
+        "n_ctrl": 30,
+        "T_obs_wav": 134.0,
+        "T_obs_hilb": 134.04712163492525,
+        "err_signed": 4.0,
+        "plv_dapt": 0.9666964378814781,
+        "plv_ctrl": 0.7516446772480312,
+        "R850_dapt": 0.8445736305930567,
+        "R850_ctrl": 0.10085078237380327,
+        "amp_ratio_dapt": 0.9620788329755012,
+        "amp_ratio_ctrl": 0.7886210285124329,
+        "wamp_ratio_dapt": 1.0054837843561633,
+        "wamp_ratio_ctrl": 0.7804834365357836,
+        "amp_mwu_p": 0.2950794552389241
+      },
+      {
+        "t_drive": 140,
+        "n_dapt": 15,
+        "n_ctrl": 10,
+        "T_obs_wav": 147.0,
+        "T_obs_hilb": 146.09314435444364,
+        "err_signed": 7.0,
+        "plv_dapt": 0.968090708152176,
+        "plv_ctrl": 0.9619778324801393,
+        "R850_dapt": 0.7981999094937966,
+        "R850_ctrl": 0.07153664876545916,
+        "amp_ratio_dapt": 1.1317742023138655,
+        "amp_ratio_ctrl": 0.9081714185585358,
+        "wamp_ratio_dapt": 0.9768754085218487,
+        "wamp_ratio_ctrl": 0.9536921758689219,
+        "amp_mwu_p": 0.8897069355331012
+      },
+      {
+        "t_drive": 150,
+        "n_dapt": 17,
+        "n_ctrl": 20,
+        "T_obs_wav": 155.0,
+        "T_obs_hilb": 154.57391073291245,
+        "err_signed": 5.0,
+        "plv_dapt": 0.9529583246584584,
+        "plv_ctrl": 0.6471480948562709,
+        "R850_dapt": 0.8033825816208731,
+        "R850_ctrl": 0.298982699472609,
+        "amp_ratio_dapt": 1.0528426903619672,
+        "amp_ratio_ctrl": 0.5170389198137725,
+        "wamp_ratio_dapt": 1.0718597559967953,
+        "wamp_ratio_ctrl": 0.5993379579489986,
+        "amp_mwu_p": 0.000270639778195886
+      },
+      {
+        "t_drive": 160,
+        "n_dapt": 15,
+        "n_ctrl": 10,
+        "T_obs_wav": 166.0,
+        "T_obs_hilb": 170.92981407149344,
+        "err_signed": 6.0,
+        "plv_dapt": 0.9608109097147766,
+        "plv_ctrl": 0.3009401576871658,
+        "R850_dapt": 0.6748943902681387,
+        "R850_ctrl": 0.09509883315820104,
+        "amp_ratio_dapt": 1.782244277373715,
+        "amp_ratio_ctrl": 0.5139313021966704,
+        "wamp_ratio_dapt": 1.6337245678013552,
+        "wamp_ratio_ctrl": 0.5732353378191772,
+        "amp_mwu_p": 0.015824170195812896
+      },
+      {
+        "t_drive": 170,
+        "n_dapt": 34,
+        "n_ctrl": 24,
+        "T_obs_wav": 174.0,
+        "T_obs_hilb": 177.43459196675002,
+        "err_signed": 4.0,
+        "plv_dapt": 0.9670889040772672,
+        "plv_ctrl": 0.3766000101750861,
+        "R850_dapt": 0.7951835898284999,
+        "R850_ctrl": 0.178928818996138,
+        "amp_ratio_dapt": 1.9673574201174304,
+        "amp_ratio_ctrl": 0.7105214629295475,
+        "wamp_ratio_dapt": 1.7710914597498835,
+        "wamp_ratio_ctrl": 0.6645552773107144,
+        "amp_mwu_p": 3.551647976678298e-07
+      },
+      {
+        "t_drive": 180,
+        "n_dapt": 6,
+        "n_ctrl": 10,
+        "T_obs_wav": 182.0,
+        "T_obs_hilb": 179.63950591033603,
+        "err_signed": 2.0,
+        "plv_dapt": 0.9660243429655768,
+        "plv_ctrl": 0.4855182562437692,
+        "R850_dapt": 0.8652523082225683,
+        "R850_ctrl": 0.22720406787995648,
+        "amp_ratio_dapt": 1.4457073269054337,
+        "amp_ratio_ctrl": 0.8805135216127536,
+        "wamp_ratio_dapt": 1.4868938798267353,
+        "wamp_ratio_ctrl": 0.8067826035849287,
+        "amp_mwu_p": 0.031218781218781223
+      }
+    ],
+    "asym_plv_p": 0.31183612518532255,
+    "asym_amp_hilb_p": 6.35090582998638e-06,
+    "asym_amp_wav_p": 9.542654191491834e-06,
+    "spearman_Tdrive_ampH_dapt": [
+      0.3890547445051601,
+      2.0279473334477994e-06
+    ],
+    "spearman_Tdrive_ampW_dapt": [
+      0.40479889648441186,
+      7.023240670791123e-07
+    ],
+    "spearman_Tdrive_ampH_ctrl": [
+      -0.2089411572979441,
+      0.023168552249386732
+    ]
+  },
+  "webb2016": {
+    "n_cells_total": 147,
+    "n_cells_osc": 144,
+    "med_T_hilb_osc": 84.65420167874547,
+    "med_binder_R_all": 2.366219729144266,
+    "p_binder_all": 0.9999999999986313,
+    "med_rho_amp_om_hilb_all": -0.07647058823529412,
+    "p_rho_amp_om_hilb_all": 0.24124881217509242,
+    "med_rho_amp_per_cyc_osc": 0.3451094286078908,
+    "p_rho_amp_per_cyc_osc": 1.0887498119651775e-13,
+    "btwn_rho_amp_T_osc": [
+      0.045567076601559356,
+      0.5875973168036618
+    ],
+    "med_per_slope": 1.6428571428571428,
+    "p_per_slope": 1.78788512476275e-06
+  },
+  "vanoostrom2026": {
+    "n_mouse_mitosis_events": 58,
+    "mouse_mitosis_R_pooled": 0.2779624478612725,
+    "mouse_mitosis_p_pooled": 0.010768843577934836,
+    "mouse_mitosis_by_embryo": [
+      {
+        "embryo": "Embryo_1",
+        "n_divisions_analyzed": 15,
+        "R_clock_at_mitosis": 0.27443408845088907,
+        "mean_phase_rad": 3.0264033123307494,
+        "rayleigh_p": 0.3286529972604741,
+        "med_z_at_div": -0.29384797048837447,
+        "med_amp_dip": 1.1075507015710957
+      },
+      {
+        "embryo": "Embryo_2",
+        "n_divisions_analyzed": 20,
+        "R_clock_at_mitosis": 0.24489906281018664,
+        "mean_phase_rad": 2.72674396275901,
+        "rayleigh_p": 0.30508549219211334,
+        "med_z_at_div": -0.3747829863273268,
+        "med_amp_dip": 1.4275255847970842
+      },
+      {
+        "embryo": "Embryo_3",
+        "n_divisions_analyzed": 23,
+        "R_clock_at_mitosis": 0.40136809161738096,
+        "mean_phase_rad": 1.9097108421226174,
+        "rayleigh_p": 0.02283376104244187,
+        "med_z_at_div": -0.11476699103155719,
+        "med_amp_dip": 0.8399766361910689
+      }
+    ],
+    "n_mouse_g1s_events": 54,
+    "n_axioloids": 10,
+    "n_axioloid_g1s_events": 194
+  }
+}

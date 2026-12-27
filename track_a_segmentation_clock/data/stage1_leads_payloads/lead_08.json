@@ -1,0 +1,20 @@
+{
+  "title": "In Vivo Mouse PSM Mitosis Displays Trough-Biased Gating and Clonal Sister-Pair Phase Memory Without Arrest Collapse, While Unstratified G1-S-Clock Locking Is Null",
+  "domain": "segmentation_clock",
+  "entity_key": "mouse_psm_in_vivo_mitosis_sister_memory",
+  "phenomenon_type": "clonal_phase_inheritance_and_g1s_boundary",
+  "tier": "T2_EMPIRICAL_REAUDIT",
+  "claim": "Direct single-cell re-audit of van Oostrom et al. (2026, N=3 mouse embryos Fig 2B,C [58 mitotic divisions, 57 sister pairs], N=3 embryos Fig 2F,G [54 G1-S tracks], N=10 human axioloids Fig 7D,E [194 tracks]) reveals: (1) consistent descending/trough clock-phase bias at mitosis across all 3 embryos (pooled R=0.278, mean=+2.38 rad, Rayleigh p=0.011; z=-0.283, Wilcoxon p=0.025) with NO detectable M-phase frequency stall (omega_div_ratio=0.984, p=0.819); (2) persistent clonal sister-pair phase memory tighter than spatially matched non-sister neighbors (<30 um) in all 3 embryos (med |dphi|: 0.50 rad sisters vs 0.63 rad near non-sisters vs 0.95 rad distant; traveling wave rho(dist, |dphi|)=0.43-0.57, p<1e-20); and (3) an honest boundary condition: unstratified single-cell FUCCI-Cdt1 G1-S transitions show null unimodal phase locking to Hes7/Notch (R=0.03-0.11, p>0.4) despite strong tissue-wide HES7 coherence (R=0.60-0.94 across all 10 axioloids).",
+  "evidence_summary": "Consistent direction across all 3/3 mouse embryos (Embryo 1-3 mean mitosis phases +3.03, +2.73, +1.91 rad; sister dphi 0.489, 0.511, 0.493 rad vs near non-sisters 0.626, 0.630, 0.628 rad); 10/10 human axioloids show high inter-track HES7 coherence (0.60-0.94) with organoid-level G1-S R=0.104 (p=0.90).",
+  "effect_size": 1.35,
+  "p_value": 0.0108,
+  "surprise_score": 0.78,
+  "falsifiability_score": 0.88,
+  "breadth_score": 0.8,
+  "source_files": [
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/vanoostrom2026_mitosis_clock_phase.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/vanoostrom2026_sister_divergence.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/vanoostrom2026_g1s_clock_phase.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/vanoostrom2026_axioloid_summary.csv"
+  ]
+}

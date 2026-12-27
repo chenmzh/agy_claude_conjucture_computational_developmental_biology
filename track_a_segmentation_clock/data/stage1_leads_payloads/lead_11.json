@@ -1,0 +1,17 @@
+{
+  "title": "Isolated Zebrafish Single-Cell Her1-YFP Oscillators Exhibit Low Quality Factor, Rayleigh-Like Envelope Fluctuations, and Cell-Autonomous Period Slowing (Calibration Control)",
+  "domain": "segmentation_clock",
+  "entity_key": "isolated_zebrafish_her1_noisy_rundown",
+  "phenomenon_type": "textbook_single_cell_noise_and_rundown",
+  "tier": "T2_EMPIRICAL_REAUDIT",
+  "claim": "Across N=147 isolated zebrafish Her1-YFP PSM cells spanning 4 independent experimental days (Webb et al. 2016), autonomous cellular oscillators show low quality factor (median Q=1.19-1.86 across days), envelope-decay-normalized radial Binder ratio=2.042 consistent with near-Hopf / noise-driven Rayleigh fluctuations (2.0), and cell-autonomous period slowing (+1.64 min/cycle, Wilcoxon p=1.79e-6), independently recovering Webb et al. (2016) and Rohde et al. (2024).",
+  "evidence_summary": "Replicated across all 4 experimental days in webb2016_her1.xlsx (41, 30, 46, 30 unique avg-bkg=sub cells); med T_hilb=80.8-87.4 min, Q=1.19-1.86, period drift slope=+1.64 min/cyc (p=1.79e-6).",
+  "effect_size": 1.4,
+  "p_value": 1.79e-06,
+  "surprise_score": 0.2,
+  "falsifiability_score": 0.88,
+  "breadth_score": 0.8,
+  "source_files": [
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/webb2016_per_cell.csv"
+  ]
+}

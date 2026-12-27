@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+.ipynb_checkpoints/
+*.tmp
+*.log
+
+# Exclude downloaded third-party raw archives (re-fetchable via verified HTTP 200 URLs in literature_scan/scan_06_public_datasets.md)
+*/raw_data/
+raw_data/

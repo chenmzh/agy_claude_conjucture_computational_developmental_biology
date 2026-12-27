@@ -1,0 +1,20 @@
+{
+  "title": "Detuning-Asymmetric Entrainment Amplitude Amplification Reveals Positive Non-Isochronous Shear (q > 0) in Mouse PSM",
+  "domain": "segmentation_clock",
+  "entity_key": "mouse_psm_arnold_tongue_amplitude_asymmetry",
+  "phenomenon_type": "detuning_amplitude_asymmetry_shear",
+  "tier": "T2_EMPIRICAL_REAUDIT",
+  "claim": "Periodic entrainment of mouse PSM explants (Sanchez et al. 2022, N=505 tracks, 28 paired experimental dates) exhibits a 5.36x slow-vs-fast oscillation amplitude asymmetry at matched frequency detuning (|Delta_omega/omega_0| ~ 0.17: T_drive=170 min boosts amplitude 2.77x over matched CTRL while T_drive=120 min suppresses amplitude to 0.52x CTRL; A_det=+0.685 Hilbert / +0.689 Wavelet; MWU p=2.47e-7; n=2000 perm p=5.00e-4; paired-date Spearman rho=+0.644, p=2.16e-4), reverses dose-response slope between 130 min (decreasing) and 170 min (increasing), replicates in orthogonal drug MLN4924 (6.6x boost at 170 min) and held-out 3D intactPSM tails (N=56, MWU p=2.92e-3), and requires positive non-isochronous shear (q > 0) in amplitude-phase Stuart-Landau theory (Engines 2-3), falsifying pure phase-only models (A_det ~ 0).",
+  "evidence_summary": "Sanchez 2022 2.0D spreadout (N=140 DAPT, N=118 CTRL, 28 paired dates): Spearman(T_drive, AmpH)=+0.389 (p=2.03e-6), zero-bandpass rel_std_ratio rho=+0.453 (p=1.84e-8, CTRL NS p=0.101), paired-date DAPT/CTRL rho=+0.644 (p=2.16e-4, perm p=5e-4); 170m vs 120m CTRL-norm ratio=5.36x (Hilbert) / 5.44x (Wavelet); OOD intactPSM 170m 1.179 vs 0.658 (p=2.92e-3); unperturbed CTRL amp-period rho=+0.323 (p=3.54e-4, N=118).",
+  "effect_size": 2.4,
+  "p_value": 2.47e-07,
+  "surprise_score": 0.92,
+  "falsifiability_score": 0.95,
+  "breadth_score": 0.92,
+  "source_files": [
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/sanchez2022_per_explant.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine2_sl_arnold_tongue.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine3_lawA_sl_exact.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/tier3_probe_Adet.csv"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Species-Timescale Scaling (T_M/T_0)^2, Clonal-Advection-Gating Synergy, and Shear-Amplified Mitotic Collapse Reconcile Hammond (2025) vs. van Oostrom (2026)",
+  "domain": "segmentation_clock",
+  "entity_key": "clock_mitosis_species_timescale_clonal_synergy",
+  "phenomenon_type": "delay_mitosis_resonance_and_clonal_rescue",
+  "tier": "T3_CUSTOM_PROBE",
+  "claim": "Uniform PSM mitotic dephasing is governed by the dimensionless destabilization number R_mit = r_div*(1 - cos(Omega*T_M)) / (2*K_eff(tau, q, alpha)), which collapses N=144 Engine 1 & Engine 2 regimes onto a single synchrony curve (Spearman rho=-0.858, p=8.05e-43) and resolves Hammond (2025) vs. van Oostrom (2026) via three quantitative mechanisms: (1) human (T_M/T_0~0.08) and mouse (~0.13) sit far below the zebrafish (~0.48) anti-phase resonance regime (R_mit 6x-16x smaller); (2) at strictly rate-matched r_div=0.23, clock-phase gating alone on static lattices fails to rescue delayed synchrony (p=0.645), whereas pairing clock-gating with division-driven clonal daughter-insertion advection dramatically rescues synchrony (R_loc: 0.646 -> 0.928 clonal -> 0.979 clonal+gated, MWU p=1.55e-4); and (3) nonreciprocal coupling (ReKu even at 2x matched stiffness, ERIC alpha=+0.6) and positive cellular shear (SL q=+1.0) sharply worsen delayed mitotic collapse (R drops 0.896 -> 0.537 in SL q=+1.0 at mouse T_M=0.15, tau=0.16).",
+  "evidence_summary": "Engine 1 (N=80 ring + rate-matched Control 2 n=8 seeds: advect_gated vs advect_uncoupled p=1.55e-4; stiffness-matched ReKu vs Kuramoto p=1.55e-4; ERIC vs Kuramoto p=1.55e-4), Engine 2 (SL M-phase amplitude decay dz=-gamma_M*z, q=0 vs q=+1.0), Engine 3 Fokker-Planck law, and Tier-3 R_mit collapse.",
+  "effect_size": 2.45,
+  "p_value": 8.05e-43,
+  "surprise_score": 0.93,
+  "falsifiability_score": 0.95,
+  "breadth_score": 0.94,
+  "source_files": [
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine1_clock_mitosis.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine2_sl_clock_mitosis.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine3_lawC_mitosis_fp.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/control2_rate_matched_mitosis.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/tier3_probe_Rmit_collapse.csv"
+  ]
+}

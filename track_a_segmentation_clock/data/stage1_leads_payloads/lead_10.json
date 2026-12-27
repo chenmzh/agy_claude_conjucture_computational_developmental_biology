@@ -1,0 +1,18 @@
+{
+  "title": "Uncoupled Uniform M-Phase Transcriptional Arrest Progressively Degrades Tissue Synchrony as Arrest Duration and Coupling Delay Grow (Calibration Control)",
+  "domain": "segmentation_clock",
+  "entity_key": "uncoupled_mitosis_synchrony_degradation",
+  "phenomenon_type": "textbook_mitotic_dephasing",
+  "tier": "T1_BLIND_SCAN",
+  "claim": "In delay-coupled segmentation clock tissues undergoing uncoupled uniform mitosis, increasing M-phase transcriptional arrest duration T_M/T_0 (0.08 -> 0.55) and intercellular coupling delay tau/T_0 (0.0 -> 0.22) monotonically degrades global Kuramoto order parameter R (Engine 1: 0.925 -> 0.154; Engine 2 SL: 0.917 -> 0.294), reproducing Horikawa (2006), Delaune (2012), and Hammond et al. (2025).",
+  "evidence_summary": "Monotonic degradation verified across Engine 1 (Kuramoto), Engine 2 (Stuart-Landau), and Engine 3 Fokker-Planck theory.",
+  "effect_size": 2.0,
+  "p_value": 1e-10,
+  "surprise_score": 0.15,
+  "falsifiability_score": 0.92,
+  "breadth_score": 0.85,
+  "source_files": [
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine1_clock_mitosis.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine2_sl_clock_mitosis.csv"
+  ]
+}

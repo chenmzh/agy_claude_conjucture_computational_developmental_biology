@@ -1,0 +1,17 @@
+{
+  "title": "Unified Delay-Tolerance Compression Law: Intrinsic Isochron Shear and Nonreciprocal Biharmonic Coupling Shrink Critical Delay to pi/2 - arctan(q + alpha)",
+  "domain": "segmentation_clock",
+  "entity_key": "stuart_landau_shear_delay_compression_equivalence",
+  "phenomenon_type": "shear_delay_instability_compression",
+  "tier": "T3_CUSTOM_PROBE",
+  "claim": "Reciprocal diffusive coupling of positively sheared Stuart-Landau oscillators (q > 0) and explicit nonreciprocal biharmonic ERIC coupling (alpha > 0) obey the unified delay-stability boundary Omega*tau_c = pi/2 - arctan(q + alpha), collapsing Engine 1 and Engine 2 synchrony onto the dimensionless margin M_delay = cos(Omega*tau + arctan(q + alpha)) (rho=+0.911, p=3.84e-30).",
+  "evidence_summary": "Tier-3 probe across N=76 regimes lifts Engine 2 SL rank correlation from naive cos(Om*tau) rho=+0.557 to unified M_delay rho=+0.921 and raises binary sync-boundary accuracy from 77.6% to 88.2%.",
+  "effect_size": 2.3,
+  "p_value": 3.84e-30,
+  "surprise_score": 0.9,
+  "falsifiability_score": 0.95,
+  "breadth_score": 0.9,
+  "source_files": [
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/tier3_probe_Mdelay_collapse.csv"
+  ]
+}

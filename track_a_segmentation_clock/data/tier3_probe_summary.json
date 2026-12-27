@@ -1,0 +1,47 @@
+{
+  "probe1_Adet": {
+    "n_conditions": 27,
+    "mouse_120vs170_Adet": 0.6854160208785114
+  },
+  "probe2_Mdelay": {
+    "n_regimes": 76,
+    "rho_naive": 0.6453607036707187,
+    "rho_unified": 0.9107389453228424,
+    "p_unified": 3.8391969190457706e-30,
+    "acc_naive": 0.7763157894736842,
+    "acc_unified": 0.881578947368421,
+    "rho_e1": 0.9128015852684446,
+    "rho_e2": 0.9210346329580033
+  },
+  "probe3_Rmit": {
+    "n_regimes": 144,
+    "rho_all": -0.8574988973523272,
+    "p_all": 8.048977089590678e-43,
+    "rho_e1": -0.8838680940017478,
+    "rho_e2": -0.8271946793534322,
+    "rho_naive_e2": -0.7234242165088024,
+    "species_map": {
+      "Human_iPSC_PSM": {
+        "T_M_over_T0": 0.08,
+        "R_mit": 0.0966,
+        "R_pred": 0.908
+      },
+      "Mouse_PSM_vanOostrom2026": {
+        "T_M_over_T0": 0.13,
+        "R_mit": 0.2464,
+        "R_pred": 0.782
+      },
+      "Zebrafish_PSM_Hammond2025": {
+        "T_M_over_T0": 0.48,
+        "R_mit": 1.5563,
+        "R_pred": 0.211
+      }
+    }
+  },
+  "probe4_ReKu_mobility": {
+    "reku_tau0_gain": 0.4094206137744668,
+    "reku_tau008_gain": 0.4242527643530495,
+    "analytical_keff_peak": 0.27461941278311697,
+    "analytical_sigma_opt": 0.8
+  }
+}

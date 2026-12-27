@@ -1,0 +1,21 @@
+{
+  "title": "Delay-Induced Dead-Zone Collapse of Rectified Kuramoto (ReKu) Coupling and Mobility-Mediated Stochastic Rescue Reconcile Ho (2024) and Roy & Francois (2026)",
+  "domain": "segmentation_clock",
+  "entity_key": "reku_delay_deadzone_mobility_rescue",
+  "phenomenon_type": "nonreciprocal_deadzone_mobility_crossover",
+  "tier": "T1_BLIND_SCAN",
+  "claim": "Because Rectified Kuramoto coupling H_+(dphi) = max(0, sin(dphi)) vanishes for negative arguments, any nonzero intercellular coupling delay tau > 0 traps the synchronized state inside a dead zone (sin(-Omega*tau) < 0 => K_eff(0) = 0), degrading synchrony even at tau = 0.05*T_0 (Engine 1 R=0.732 vs Kuramoto 0.920; Engine 2 SL R=0.755 vs 0.923) and making ReKu worst on static 2D lattices (R_y=0.454 at tau=0, 0.306 with 27.2 vortices at tau=0.08). Conversely, cell mixing (D_cell > 0) convolves the C^0 kink into a smooth ERIC-like kernel and lifts analytical delayed K_eff(tau=0.05) non-monotonically from 0.000 to 0.275 (Engine 3), uniquely reducing 2D vortices (-3.0 at tau=0, -8.2 at tau=0.08) and flipping ReKu from last to #1 transverse wave coherence (R_y=0.864 at r_swap=6, +90% to +139% gain).",
+  "evidence_summary": "Confirmed across Engine 1 (1D delay ring + 20x20 2D mobility lattice, 6 seeds), Engine 2 (48-cell SL reku_sl ring), and Engine 3 (exact Gauss-Hermite convolution H_eff(dphi; sigma)). ReKu is the ONLY kernel whose 2D vortex count decreases under cell mixing.",
+  "effect_size": 2.35,
+  "p_value": 1e-06,
+  "surprise_score": 0.94,
+  "falsifiability_score": 0.94,
+  "breadth_score": 0.9,
+  "source_files": [
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine1_delay_stability.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine1_2d_mobility_vortices.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine2_sl_delay_stability.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/engine3_lawB2_reku_smoothing.csv",
+    "/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology/track_a_segmentation_clock/data/tier3_probe_reku_mobility.csv"
+  ]
+}

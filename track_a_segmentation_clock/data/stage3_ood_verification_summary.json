@@ -1,0 +1,95 @@
+{
+  "ood1_2d_delay": {
+    "2d_kuramoto_tau016": 0.960834108778886,
+    "2d_eric_p07_tau016": 0.0512735933558788,
+    "p_eric_p07": 0.0010822510822510823,
+    "2d_kuramoto_tau028": 0.11144203829381788,
+    "2d_eric_m07_tau028": 0.9788792311115331,
+    "p_eric_m07": 0.0010822510822510823,
+    "2d_sl_q0_tau016": 0.9577130859769817,
+    "2d_sl_q1_tau016": 0.7376610446557001,
+    "p_sl_q1": 0.0010822510822510823,
+    "2d_sl_q0_tau028": 0.03887302605252045,
+    "2d_sl_qm1_tau028": 0.8946787901962777,
+    "p_sl_qm1": 0.0010822510822510823,
+    "dt_conv_rel_pct": 0.28565501956996364
+  },
+  "ood2_offlattice_reku": {
+    "summary": {
+      "kuramoto_tau0.00_D0.0": {
+        "R_glob_mean": 0.6043824081596639,
+        "R_glob_sd": 0.1152384325079062,
+        "R_loc_mean": 0.9196749415825772
+      },
+      "kuramoto_tau0.00_D1.5": {
+        "R_glob_mean": 0.8147573546948048,
+        "R_glob_sd": 0.04314532855445066,
+        "R_loc_mean": 0.9509243316020131
+      },
+      "kuramoto_tau0.08_D0.0": {
+        "R_glob_mean": 0.6605204334701922,
+        "R_glob_sd": 0.19094441039610419,
+        "R_loc_mean": 0.9361112258065252
+      },
+      "kuramoto_tau0.08_D1.5": {
+        "R_glob_mean": 0.8339881836739275,
+        "R_glob_sd": 0.0313184590436988,
+        "R_loc_mean": 0.9535506037065786
+      },
+      "reku_tau0.00_D0.0": {
+        "R_glob_mean": 0.5139959641550909,
+        "R_glob_sd": 0.1854204546434356,
+        "R_loc_mean": 0.8451998001989982
+      },
+      "reku_tau0.00_D1.5": {
+        "R_glob_mean": 0.8198302178441961,
+        "R_glob_sd": 0.05762389666977331,
+        "R_loc_mean": 0.9115615149140173
+      },
+      "reku_tau0.08_D0.0": {
+        "R_glob_mean": 0.2986861451935147,
+        "R_glob_sd": 0.11300467538946966,
+        "R_loc_mean": 0.6694562480683618
+      },
+      "reku_tau0.08_D1.5": {
+        "R_glob_mean": 0.732888510079429,
+        "R_glob_sd": 0.0818706804453876,
+        "R_loc_mean": 0.8052268233390119
+      }
+    },
+    "p_reku_tau0_rescue": 0.0034965034965034965,
+    "p_reku_tau008_rescue": 7.77000777000777e-05,
+    "p_static_deadzone": 0.0005439005439005439
+  },
+  "ood3_biochemical_lewis_and_nulls": {
+    "lewis_T0_min": 92.0,
+    "lewis_n_cells": 150,
+    "lewis_med_AT": NaN,
+    "lewis_med_TA": NaN,
+    "lewis_med_asym": NaN,
+    "lewis_p_asym": NaN,
+    "lewis_entrain_ratio": 1.2482200905596779,
+    "lewis_entrain_Adet": 0.1104073803102993,
+    "lewis_entrain_p": 1.5099296795810785e-11,
+    "ar2_clean_n": 1000,
+    "ar2_clean_med_asym": 0.03086560623299471,
+    "webb_gt_ar2_asym_p": 0.001639850706067968,
+    "webb_gt_ar2_AT_p": 0.028374614348240138,
+    "sanchez_jackknife_min_rho": 0.6109926977517475,
+    "sanchez_jackknife_max_rho": 0.7123856987680012
+  },
+  "ood4_sl_clonal_and_vo_perms": {
+    "sl_static_unc_Rloc": 0.6324051016642768,
+    "sl_advect_unc_Rloc": 0.8942771403741555,
+    "sl_advect_gat_Rloc": 0.9422501720156987,
+    "sl_advect_unc_Rglob": 0.7921432120965343,
+    "sl_advect_gat_Rglob": 0.8658033234334129,
+    "p_sl_clonal_gt_static": 0.0010822510822510823,
+    "p_sl_synergy_gt_advunc": 0.0010822510822510823,
+    "sl_dt_conv_rel_pct": 0.029732180841142507,
+    "vo_mitosis_R": 0.2779624478612725,
+    "vo_mitosis_perm_p_R": 0.010994502748625687,
+    "vo_mitosis_med_z": -0.2828211285845619,
+    "vo_mitosis_perm_p_z": 0.01699150424787606
+  }
+}

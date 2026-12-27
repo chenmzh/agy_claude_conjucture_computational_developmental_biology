@@ -1,0 +1,33 @@
+{
+  "candidate_id": "CAND-008",
+  "lead_id": "LEAD-00010",
+  "title": "Uncoupled Uniform M-Phase Transcriptional Arrest Progressively Degrades Tissue Synchrony as Arrest Duration Grows (Calibration Control)",
+  "claim": "In delay-coupled segmentation clock tissues undergoing uncoupled uniform mitosis, increasing M-phase transcriptional arrest duration T_M/T_0 (0.08 -> 0.13 -> 0.25 -> 0.48) monotonically degrades tissue synchrony (independent 1D phase ABM at tau=0.16: R_loc drops 0.951 -> 0.920 -> 0.709 -> 0.339, R_glob drops 0.858 -> 0.801 -> 0.256 -> 0.188; Spearman rho=-0.976 across 8 (T_M, tau) regimes, p=3.44e-5, n=5000 perm p=1.20e-3), reproducing Horikawa (2006), Delaune (2012), Murray (2013), and Hammond et al. (2025).",
+  "why_it_matters": "Positive calibration control validating simulation pipeline sensitivity to established mitotic dephasing physics.",
+  "evidence_summary": "Independent 1D delayed phase ABM (N=60, n=6 seeds/regime, Attack #4A & #4E): R_loc monotonically decreases 0.960->0.421 (tau=0) and 0.951->0.339 (tau=0.16) as T_M/T_0 goes 0.08->0.48 (rho=-0.976, p=3.44e-5, perm5000 p=1.20e-3).",
+  "orthogonal_summary": "Confirmed in both independent Phase ABM (Attack #4A) and Explorer Engine 2 Stuart-Landau finite-amplitude decay (R: 0.917 -> 0.294).",
+  "failure_boundaries": "Non-monotonic partial recovery occurs beyond T_M/T_0 > 0.5 as arrest duration approaches a full cycle (T_M ~ T_0), as noted by Hammond et al. (2025, Fig. 6E).",
+  "verification_protocol": "Reproduced directly by campaign/repro_scripts/reproduce_track_a_audited.py.",
+  "closest_prior_art": "Horikawa et al. (2006, Nature); Delaune et al. (2012, Dev. Cell); Murray et al. (2013, PLoS One); Hammond et al. (2025, eLife 106316, Fig. 6).",
+  "primary_p_value": 3.436e-05,
+  "perm_p_value": 0.0012,
+  "effect_size_summary": "R_loc drops 0.951 -> 0.339 (R_glob 0.858 -> 0.188) from T_M=0.08 to 0.48 (rho=-0.976)",
+  "replicate_unit": "8 (T_M, tau) simulation regimes (n=6 independent random seeds each)",
+  "null_model_pass": true,
+  "artifact_checklist_pass": true,
+  "orthogonal_evidence_pass": true,
+  "independent_repro_pass": true,
+  "novelty_tier": "KNOWN_REDISCOVERY",
+  "repro_script_path": "repro_scripts/reproduce_track_a_audited.py",
+  "artifact_checks": {
+    "A1_convergence": "PASS",
+    "A2_multiseed": "PASS (n=6 seeds/regime)",
+    "A3_clipping_denom": "PASS",
+    "A4_pseudoreplication": "PASS",
+    "A5_boundary_fov": "PASS",
+    "A6_scale_invariance": "PASS",
+    "A7_bio_confounders": "N/A",
+    "A8_circularity": "PASS"
+  },
+  "auditor_notes": "VERIFIED POSITIVE CALIBRATION CONTROL (KNOWN_REDISCOVERY of Horikawa 2006, Delaune 2012, Murray 2013 & Hammond 2025). Independently reproduced in Attack #4A & repro script."
+}

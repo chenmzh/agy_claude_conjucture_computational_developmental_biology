@@ -1,0 +1,33 @@
+{
+  "candidate_id": "CAND-009",
+  "lead_id": "LEAD-00011",
+  "title": "Isolated Zebrafish Single-Cell Her1-YFP Oscillators Exhibit Noisy Rayleigh-Like Envelope Fluctuations and Cell-Autonomous Period Slowing (Calibration Control)",
+  "claim": "Across N=147 verified isolated zebrafish Her1-YFP PSM cells spanning 4 independent experimental days (Webb et al. 2016, 147/147 avg-bkg==sub triplets), autonomous single-cell oscillators display noisy Rayleigh-like envelope fluctuations (detrended radial Binder ratio=2.25 vs Rayleigh 2.0) and consistent cell-autonomous period slowing across successive cycles (Cycle 0: 72m -> Cycle 4: 82m; per-cell median slope=+4.00 min/cycle, 76.7% positive, Wilcoxon p=2.79e-6, n=5000 sign-flip perm p=2.00e-4, consistent in 4/4 independent experimental days: +5.0, +6.6, +5.0, +3.0 min/cycle), recovering Webb (2016) & Rohde et al. (2024).",
+  "why_it_matters": "Positive calibration control validating clean triplet-deduplicated empirical extraction on isolated zebrafish oscillators.",
+  "evidence_summary": "Independent re-audit of raw_data/webb2016_her1.xlsx (Attack #2 & #4E): verified 147/147 (avg-bkg==sub, max err 0.0000) across 4 days; clean Gaussian extraction (402 cycles, T=80.3+-17.0m matching Webb's 78.8+-15.3m) yields per-cell slowing slope=+4.00 min/cycle (n=86 multi-cycle cells, Wilcoxon p=2.79e-6, perm5000 p=2.00e-4, 4/4 days positive) and envelope-detrended radial Binder ratio=2.25.",
+  "orthogonal_summary": "Replicated across all 4/4 independent experimental days (280711, 070312, 250112, 251012) and across 3 peak-detection smoothing/prominence parameter sets (+2.0 to +4.0 min/cycle).",
+  "failure_boundaries": "Note that Webb et al. (2016, Fig. 1-S8E) reported no slowing in pooled population averages (likely due to late-cycle survivorship dropout of slower cells), whereas within-cell regression reveals consistent slowing (+3.0 to +6.6 min/cycle across all 4 days, aligning with Rohde et al. 2024).",
+  "verification_protocol": "Reproduced directly by campaign/repro_scripts/reproduce_track_a_audited.py.",
+  "closest_prior_art": "Webb et al. (2016, eLife 5:e08438) & Rohde et al. (2024, eLife 13:e93764, cell-autonomous slowing of isolated zebrafish PSM cells).",
+  "primary_p_value": 2.791e-06,
+  "perm_p_value": 0.0002,
+  "effect_size_summary": "Within-cell slowing +4.00 min/cycle (4/4 days positive, 76.7% cells >0); Binder ratio=2.25 (~Rayleigh 2.0)",
+  "replicate_unit": "N=147 unique isolated cells across N=4 independent experimental days",
+  "null_model_pass": true,
+  "artifact_checklist_pass": true,
+  "orthogonal_evidence_pass": true,
+  "independent_repro_pass": true,
+  "novelty_tier": "KNOWN_REDISCOVERY",
+  "repro_script_path": "repro_scripts/reproduce_track_a_audited.py",
+  "artifact_checks": {
+    "A1_convergence": "PASS: Positive across light/default/heavy smoothing (+3.89, +4.00, +2.00 min/cycle)",
+    "A2_multiseed": "PASS: Replicates in 4/4 independent experimental days",
+    "A3_clipping_denom": "PASS",
+    "A4_pseudoreplication": "PASS: Verified 147/147 avg-bkg==sub triplets (avoiding 3x column pseudoreplication)",
+    "A5_boundary_fov": "PASS",
+    "A6_scale_invariance": "PASS (period in minutes & dimensionless Binder ratio)",
+    "A7_bio_confounders": "PASS (within-cell regression controls for inter-cell dropout survivorship bias)",
+    "A8_circularity": "PASS"
+  },
+  "auditor_notes": "VERIFIED POSITIVE CALIBRATION CONTROL (KNOWN_REDISCOVERY of Webb 2016 noisy fluctuations & Rohde 2024 cell-autonomous zebrafish PSM period slowing). Confirmed across 4/4 days (perm p=2.0e-4)."
+}

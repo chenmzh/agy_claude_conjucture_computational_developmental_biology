@@ -1,0 +1,298 @@
+{
+  "generated_at": "2026-12-27T17:47:07Z",
+  "raw_lead_count": 11,
+  "unique_candidate_count": 9,
+  "jaccard_threshold": 0.55,
+  "candidates": [
+    {
+      "candidate_id": "CAND-003",
+      "representative_lead_id": "LEAD-00004",
+      "merged_lead_ids": [
+        "LEAD-00004",
+        "LEAD-00005"
+      ],
+      "fingerprints": [
+        "224692c354822461",
+        "d72b9251042b284d"
+      ],
+      "merge_reasons": [
+        "jaccard=0.645>=0.55"
+      ],
+      "domain": "segmentation_clock",
+      "entity_key": "unified_delay_tolerance_compression_nonreciprocal_shear",
+      "phenomenon_type": "delay_stability_boundary_compression",
+      "tiers_observed": [
+        "T1_BLIND_SCAN",
+        "T3_CUSTOM_PROBE"
+      ],
+      "title": "Unified Delay-Tolerance Compression Law: Nonreciprocal Biharmonic Coupling and Intrinsic Isochron Shear Equivalently Shrink Critical Delay to pi/2 - arctan(q + alpha)",
+      "claim": "Explicit nonreciprocal biharmonic ERIC coupling (alpha > 0, Roy & Francois 2026) and 100% reciprocal diffusive coupling of positively sheared Stuart-Landau oscillators (q > 0) obey a single unified delay-stability boundary Omega*tau_c(q, alpha) = pi/2 - arctan(q + alpha), compressing intercellular coupling-delay tolerance by 30-50% relative to classical delayed Kuramoto (pi/2) and collapsing all N=76 Engine 1 & Engine 2 regimes onto the dimensionless margin M_delay = cos(Omega*tau + arctan(q + alpha)) (Spearman rho=+0.911, p=3.84e-30 vs naive cos(Omega*tau) rho=+0.645).",
+      "triage_score": 0.9197,
+      "score_breakdown": {
+        "effect_norm": 0.8333,
+        "surprise": 0.95,
+        "falsifiability": 0.96,
+        "breadth": 0.92,
+        "cross_tier_bonus": 1.0
+      },
+      "raw_p_values": [
+        3.84e-30,
+        3.84e-30
+      ],
+      "triage_rank": 1
+    },
+    {
+      "candidate_id": "CAND-001",
+      "representative_lead_id": "LEAD-00001",
+      "merged_lead_ids": [
+        "LEAD-00001",
+        "LEAD-00002"
+      ],
+      "fingerprints": [
+        "d64cb94d100904e8"
+      ],
+      "merge_reasons": [
+        "exact_sha256_fingerprint"
+      ],
+      "domain": "segmentation_clock",
+      "entity_key": "mouse_psm_arnold_tongue_amplitude_asymmetry",
+      "phenomenon_type": "detuning_amplitude_asymmetry_shear",
+      "tiers_observed": [
+        "T1_BLIND_SCAN",
+        "T2_EMPIRICAL_REAUDIT"
+      ],
+      "title": "Detuning-Asymmetric Entrainment Amplitude Amplification Reveals Positive Non-Isochronous Shear (q > 0) in Mouse PSM",
+      "claim": "Periodic entrainment of mouse PSM explants (Sanchez et al. 2022, N=505 tracks, 28 paired experimental dates) exhibits a 5.36x slow-vs-fast oscillation amplitude asymmetry at matched frequency detuning (|Delta_omega/omega_0| ~ 0.17: T_drive=170 min boosts amplitude 2.77x over matched CTRL while T_drive=120 min suppresses amplitude to 0.52x CTRL; A_det=+0.685 Hilbert / +0.689 Wavelet; MWU p=2.47e-7; n=2000 perm p=5.00e-4; paired-date Spearman rho=+0.644, p=2.16e-4), reverses dose-response slope between 130 min (decreasing) and 170 min (increasing), replicates in orthogonal drug MLN4924 (6.6x boost at 170 min) and held-out 3D intactPSM tails (N=56, MWU p=2.92e-3), and requires positive non-isochronous shear (q > 0) in amplitude-phase Stuart-Landau theory (Engines 2-3), falsifying pure phase-only models (A_det ~ 0).",
+      "triage_score": 0.901,
+      "score_breakdown": {
+        "effect_norm": 0.8,
+        "surprise": 0.92,
+        "falsifiability": 0.95,
+        "breadth": 0.92,
+        "cross_tier_bonus": 1.0
+      },
+      "raw_p_values": [
+        2.47e-07,
+        1e-05
+      ],
+      "triage_rank": 2
+    },
+    {
+      "candidate_id": "CAND-005",
+      "representative_lead_id": "LEAD-00007",
+      "merged_lead_ids": [
+        "LEAD-00007"
+      ],
+      "fingerprints": [
+        "ac893942b4c1cd13"
+      ],
+      "merge_reasons": [],
+      "domain": "segmentation_clock",
+      "entity_key": "clock_mitosis_species_timescale_clonal_synergy",
+      "phenomenon_type": "delay_mitosis_resonance_and_clonal_rescue",
+      "tiers_observed": [
+        "T3_CUSTOM_PROBE"
+      ],
+      "title": "Species-Timescale Scaling (T_M/T_0)^2, Clonal-Advection-Gating Synergy, and Shear-Amplified Mitotic Collapse Reconcile Hammond (2025) vs. van Oostrom (2026)",
+      "claim": "Uniform PSM mitotic dephasing is governed by the dimensionless destabilization number R_mit = r_div*(1 - cos(Omega*T_M)) / (2*K_eff(tau, q, alpha)), which collapses N=144 Engine 1 & Engine 2 regimes onto a single synchrony curve (Spearman rho=-0.858, p=8.05e-43) and resolves Hammond (2025) vs. van Oostrom (2026) via three quantitative mechanisms: (1) human (T_M/T_0~0.08) and mouse (~0.13) sit far below the zebrafish (~0.48) anti-phase resonance regime (R_mit 6x-16x smaller); (2) at strictly rate-matched r_div=0.23, clock-phase gating alone on static lattices fails to rescue delayed synchrony (p=0.645), whereas pairing clock-gating with division-driven clonal daughter-insertion advection dramatically rescues synchrony (R_loc: 0.646 -> 0.928 clonal -> 0.979 clonal+gated, MWU p=1.55e-4); and (3) nonreciprocal coupling (ReKu even at 2x matched stiffness, ERIC alpha=+0.6) and positive cellular shear (SL q=+1.0) sharply worsen delayed mitotic collapse (R drops 0.896 -> 0.537 in SL q=+1.0 at mouse T_M=0.15, tau=0.16).",
+      "triage_score": 0.8413,
+      "score_breakdown": {
+        "effect_norm": 0.8167,
+        "surprise": 0.93,
+        "falsifiability": 0.95,
+        "breadth": 0.94,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        8.05e-43
+      ],
+      "triage_rank": 3
+    },
+    {
+      "candidate_id": "CAND-004",
+      "representative_lead_id": "LEAD-00006",
+      "merged_lead_ids": [
+        "LEAD-00006"
+      ],
+      "fingerprints": [
+        "74a50172673473ae"
+      ],
+      "merge_reasons": [],
+      "domain": "segmentation_clock",
+      "entity_key": "reku_delay_deadzone_mobility_rescue",
+      "phenomenon_type": "nonreciprocal_deadzone_mobility_crossover",
+      "tiers_observed": [
+        "T1_BLIND_SCAN"
+      ],
+      "title": "Delay-Induced Dead-Zone Collapse of Rectified Kuramoto (ReKu) Coupling and Mobility-Mediated Stochastic Rescue Reconcile Ho (2024) and Roy & Francois (2026)",
+      "claim": "Because Rectified Kuramoto coupling H_+(dphi) = max(0, sin(dphi)) vanishes for negative arguments, any nonzero intercellular coupling delay tau > 0 traps the synchronized state inside a dead zone (sin(-Omega*tau) < 0 => K_eff(0) = 0), degrading synchrony even at tau = 0.05*T_0 (Engine 1 R=0.732 vs Kuramoto 0.920; Engine 2 SL R=0.755 vs 0.923) and making ReKu worst on static 2D lattices (R_y=0.454 at tau=0, 0.306 with 27.2 vortices at tau=0.08). Conversely, cell mixing (D_cell > 0) convolves the C^0 kink into a smooth ERIC-like kernel and lifts analytical delayed K_eff(tau=0.05) non-monotonically from 0.000 to 0.275 (Engine 3), uniquely reducing 2D vortices (-3.0 at tau=0, -8.2 at tau=0.08) and flipping ReKu from last to #1 transverse wave coherence (R_y=0.864 at r_swap=6, +90% to +139% gain).",
+      "triage_score": 0.8257,
+      "score_breakdown": {
+        "effect_norm": 0.7833,
+        "surprise": 0.94,
+        "falsifiability": 0.94,
+        "breadth": 0.9,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        1e-06
+      ],
+      "triage_rank": 4
+    },
+    {
+      "candidate_id": "CAND-002",
+      "representative_lead_id": "LEAD-00003",
+      "merged_lead_ids": [
+        "LEAD-00003"
+      ],
+      "fingerprints": [
+        "9f73bf2057f5f8fc"
+      ],
+      "merge_reasons": [],
+      "domain": "segmentation_clock",
+      "entity_key": "zebrafish_single_cell_her1_causal_shear",
+      "phenomenon_type": "directed_amplitude_to_next_period_lag",
+      "tiers_observed": [
+        "T2_EMPIRICAL_REAUDIT"
+      ],
+      "title": "Directed Cycle-to-Cycle Amplitude-to-Next-Period Coupling Diagnoses Intrinsic Positive Isochron Shear in Single Zebrafish PSM Cells",
+      "claim": "In N=147 isolated zebrafish Her1-YFP PSM cells across 4 independent experimental days (Webb et al. 2016, verified avg-bkg=sub triplets), oscillation amplitude in cycle k strongly predicts the period of the subsequent cycle k+1 (median rho(A_k, T_{k+1})=+0.300, Wilcoxon p=2.39e-9, n=1000 perm p=0.001) while the reverse lag is null (rho(T_k, A_{k+1})=+0.090, p=0.069), yielding a directed causal asymmetry AT-TA=+0.338 (p=2.29e-4, perm p=0.001) that survives first-differencing to remove rundown trends (r(dA_k, dT_{k+1})=+0.205, p=6.62e-5) and exceeds linear damped AR(2) surrogates (AT-TA=-0.051), providing cross-species single-cell confirmation of positive shear (q > 0).",
+      "triage_score": 0.7292,
+      "score_breakdown": {
+        "effect_norm": 0.55,
+        "surprise": 0.88,
+        "falsifiability": 0.9,
+        "breadth": 0.85,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        2.39e-09
+      ],
+      "triage_rank": 5
+    },
+    {
+      "candidate_id": "CAND-006",
+      "representative_lead_id": "LEAD-00008",
+      "merged_lead_ids": [
+        "LEAD-00008"
+      ],
+      "fingerprints": [
+        "9f63ba5713c46337"
+      ],
+      "merge_reasons": [],
+      "domain": "segmentation_clock",
+      "entity_key": "mouse_psm_in_vivo_mitosis_sister_memory",
+      "phenomenon_type": "clonal_phase_inheritance_and_g1s_boundary",
+      "tiers_observed": [
+        "T2_EMPIRICAL_REAUDIT"
+      ],
+      "title": "In Vivo Mouse PSM Mitosis Displays Trough-Biased Gating and Clonal Sister-Pair Phase Memory Without Arrest Collapse, While Unstratified G1-S-Clock Locking Is Null",
+      "claim": "Direct single-cell re-audit of van Oostrom et al. (2026, N=3 mouse embryos Fig 2B,C [58 mitotic divisions, 57 sister pairs], N=3 embryos Fig 2F,G [54 G1-S tracks], N=10 human axioloids Fig 7D,E [194 tracks]) reveals: (1) consistent descending/trough clock-phase bias at mitosis across all 3 embryos (pooled R=0.278, mean=+2.38 rad, Rayleigh p=0.011; z=-0.283, Wilcoxon p=0.025) with NO detectable M-phase frequency stall (omega_div_ratio=0.984, p=0.819); (2) persistent clonal sister-pair phase memory tighter than spatially matched non-sister neighbors (<30 um) in all 3 embryos (med |dphi|: 0.50 rad sisters vs 0.63 rad near non-sisters vs 0.95 rad distant; traveling wave rho(dist, |dphi|)=0.43-0.57, p<1e-20); and (3) an honest boundary condition: unstratified single-cell FUCCI-Cdt1 G1-S transitions show null unimodal phase locking to Hes7/Notch (R=0.03-0.11, p>0.4) despite strong tissue-wide HES7 coherence (R=0.60-0.94 across all 10 axioloids).",
+      "triage_score": 0.6648,
+      "score_breakdown": {
+        "effect_norm": 0.45,
+        "surprise": 0.78,
+        "falsifiability": 0.88,
+        "breadth": 0.8,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        0.0108
+      ],
+      "triage_rank": 6
+    },
+    {
+      "candidate_id": "CAND-008",
+      "representative_lead_id": "LEAD-00010",
+      "merged_lead_ids": [
+        "LEAD-00010"
+      ],
+      "fingerprints": [
+        "2a1234fe4db71109"
+      ],
+      "merge_reasons": [],
+      "domain": "segmentation_clock",
+      "entity_key": "uncoupled_mitosis_synchrony_degradation",
+      "phenomenon_type": "textbook_mitotic_dephasing",
+      "tiers_observed": [
+        "T1_BLIND_SCAN"
+      ],
+      "title": "Uncoupled Uniform M-Phase Transcriptional Arrest Progressively Degrades Tissue Synchrony as Arrest Duration and Coupling Delay Grow (Calibration Control)",
+      "claim": "In delay-coupled segmentation clock tissues undergoing uncoupled uniform mitosis, increasing M-phase transcriptional arrest duration T_M/T_0 (0.08 -> 0.55) and intercellular coupling delay tau/T_0 (0.0 -> 0.22) monotonically degrades global Kuramoto order parameter R (Engine 1: 0.925 -> 0.154; Engine 2 SL: 0.917 -> 0.294), reproducing Horikawa (2006), Delaune (2012), and Hammond et al. (2025).",
+      "triage_score": 0.5911,
+      "score_breakdown": {
+        "effect_norm": 0.6667,
+        "surprise": 0.15,
+        "falsifiability": 0.92,
+        "breadth": 0.85,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        1e-10
+      ],
+      "triage_rank": 7
+    },
+    {
+      "candidate_id": "CAND-007",
+      "representative_lead_id": "LEAD-00009",
+      "merged_lead_ids": [
+        "LEAD-00009"
+      ],
+      "fingerprints": [
+        "e66645554beb32a4"
+      ],
+      "merge_reasons": [],
+      "domain": "segmentation_clock",
+      "entity_key": "arnold_tongue_forcing_dose_response",
+      "phenomenon_type": "textbook_arnold_tongue_widening",
+      "tiers_observed": [
+        "T2_EMPIRICAL_REAUDIT"
+      ],
+      "title": "Increased Periodic Forcing Strength Monotonically Widens the 1:1 Arnold Tongue and Enhances Phase-Locking Precision (Calibration Control)",
+      "claim": "Increasing periodic DAPT forcing concentration in mouse PSM explants (0.5D -> 1.0D -> 2.0D at T_drive=130 and 170 min; Sanchez et al. 2022) and forcing amplitude F in Engines 1-3 monotonically increases per-explant phase-locking value (PLV: 0.836 -> 0.917 -> 0.967 at 130m; 0.955 -> 0.967 at 170m) and widens the 1:1 Arnold tongue (classical Pikovsky 2001 / Sanchez 2022 calibration law).",
+      "triage_score": 0.568,
+      "score_breakdown": {
+        "effect_norm": 0.6,
+        "surprise": 0.15,
+        "falsifiability": 0.9,
+        "breadth": 0.85,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        1e-05
+      ],
+      "triage_rank": 8
+    },
+    {
+      "candidate_id": "CAND-009",
+      "representative_lead_id": "LEAD-00011",
+      "merged_lead_ids": [
+        "LEAD-00011"
+      ],
+      "fingerprints": [
+        "1284a7c127551e3e"
+      ],
+      "merge_reasons": [],
+      "domain": "segmentation_clock",
+      "entity_key": "isolated_zebrafish_her1_noisy_rundown",
+      "phenomenon_type": "textbook_single_cell_noise_and_rundown",
+      "tiers_observed": [
+        "T2_EMPIRICAL_REAUDIT"
+      ],
+      "title": "Isolated Zebrafish Single-Cell Her1-YFP Oscillators Exhibit Low Quality Factor, Rayleigh-Like Envelope Fluctuations, and Cell-Autonomous Period Slowing (Calibration Control)",
+      "claim": "Across N=147 isolated zebrafish Her1-YFP PSM cells spanning 4 independent experimental days (Webb et al. 2016), autonomous cellular oscillators show low quality factor (median Q=1.19-1.86 across days), envelope-decay-normalized radial Binder ratio=2.042 consistent with near-Hopf / noise-driven Rayleigh fluctuations (2.0), and cell-autonomous period slowing (+1.64 min/cycle, Wilcoxon p=1.79e-6), independently recovering Webb et al. (2016) and Rohde et al. (2024).",
+      "triage_score": 0.5303,
+      "score_breakdown": {
+        "effect_norm": 0.4667,
+        "surprise": 0.2,
+        "falsifiability": 0.88,
+        "breadth": 0.8,
+        "cross_tier_bonus": 0.3
+      },
+      "raw_p_values": [
+        1.79e-06
+      ],
+      "triage_rank": 9
+    }
+  ]
+}

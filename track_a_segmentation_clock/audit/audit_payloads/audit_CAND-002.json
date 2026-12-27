@@ -1,0 +1,33 @@
+{
+  "candidate_id": "CAND-002",
+  "lead_id": "LEAD-00003",
+  "title": "Directed Cycle-to-Cycle Amplitude-to-Next-Period Coupling Diagnoses Intrinsic Positive Isochron Shear in Single Zebrafish PSM Cells",
+  "claim": "Explorer claimed that in N=147 isolated zebrafish Her1-YFP PSM cells (Webb et al. 2016), cycle amplitude A_k causally predicts subsequent period T_{k+1} (med rho=+0.300, p=2.39e-9) with positive asymmetry AT-TA=+0.338, confirming intrinsic positive shear q>0.",
+  "why_it_matters": "Falsification protects against mistaking high-pass peak-splitting, shared-endpoint noise, and non-stationary culture drift for intrinsic cellular isochron shear.",
+  "evidence_summary": "Independent re-audit of raw_data/webb2016_her1.xlsx (147/147 verified avg-bkg==sub triplets across 4 days): (1) Clean Gaussian peak detection matching Webb's published 442 cycles (402 cycles, T=80.3+-17.0m): shared_AT flips negative (-0.177, p=0.585; vs n=1000 AR(6) p=0.911; vs n=1000 FFT p=0.573), asym AT-TA=0.000 (p=0.887), zero-trough-overlap Arise->T_after=-0.354 (0/4 days positive), and detrended peak height yp_det->T_next=0.000 (p=0.560, vs FFT p=1.000); (2) Same-cycle A_shared vs T in ZERO-SHEAR AR(6) (+0.420) and FFT (+0.400) surrogates is 2x larger than real data (+0.211), proving peak-detection slew-rate artifact; (3) Explorer's SavGol(61,2) high-pass over-split traces into 1,087 cycles (2.46x Webb's 442 cycles!), creating symmetric shared-peak coupling (Arise->T_before=+0.371 equals Arise->T_after=+0.378); (4) Removing shared endpoints + linear detrending/differencing even inside Explorer's SavGol(61,2) extractor collapses ALL THREE zero-overlap metrics to zero or negative (strict_yp_lag1: detrend 0.000 [p=0.76], diff -0.103 [p=0.17]; strict_Arise_lag1: -0.086 [p=0.18], diff -0.250 [p=0.008]; strict_Ashared_lag2: -0.300 [p=0.037], diff -0.200 [p=0.005]); (5) Cross-cell cycle-index matched null (n=2,000, pairing Cell i's amplitude with DIFFERENT Cell j's period) reproduces the raw positive lag on Webb-matched prom=0.08 (OBS +0.316 vs Cross-Cell +0.200, p=0.266) because amplitude peaks at cycle 2 while period slows through cycle 4; (6) Zero-peak-detector Hilbert instantaneous Spearman(A(t), omega(t)) across all N=147 cells is +0.0706 (p=0.029) \u2014 OPPOSITE sign to q>0.",
+  "orthogonal_summary": "Fails across all non-overlapping definitions, fails n=1000 AR(6)/FFT surrogates, fails n=2000 cross-cell drift null, fails 4/4 day replication, and reverses sign under peak-free Hilbert analysis.",
+  "failure_boundaries": "Completely fails once shared peaks, SavGol(61,2) 2.46x peak over-splitting, and non-stationary bell-shaped amplitude/period-slowing drift are removed.",
+  "verification_protocol": "Reproduced directly by audit/audit_attack2_webb2016.py, audit/audit_attack2b_webb_peak_artifact.py, audit/audit_attack2c_webb_drift_killtest.py, and campaign/repro_scripts/reproduce_track_a_audited.py.",
+  "closest_prior_art": "Webb et al. (2016, eLife 5:e08438, Fig. 2-S1D) originally reported no cycle-level amplitude-period correlation and modeled isolated Her1 cells with q=0; our red-team audit upholds Webb's null result.",
+  "primary_p_value": 0.585,
+  "perm_p_value": 0.5734,
+  "effect_size_summary": "Clean shared_AT=-0.177 (p=0.585); SavGol zero-overlap detrended yp_lag1=0.000 (p=0.76); Cross-cell drift null p=0.266",
+  "replicate_unit": "N=147 isolated zebrafish Her1 cells across N=4 independent experimental days",
+  "null_model_pass": false,
+  "artifact_checklist_pass": false,
+  "orthogonal_evidence_pass": false,
+  "independent_repro_pass": true,
+  "novelty_tier": "ARTIFACT_OR_FALSE",
+  "repro_script_path": "repro_scripts/reproduce_track_a_audited.py",
+  "artifact_checks": {
+    "A1_convergence": "FAIL: Effect reverses sign across smoothing/prominence settings (+0.300 at SavGol61 1087 cycles -> -0.177 at clean Gaussian 402 cycles)",
+    "A2_multiseed": "FAIL: Only 2/4 days positive for shared_AT and 0/4 days positive for zero-trough-overlap Arise->T_after on clean peaks",
+    "A3_clipping_denom": "N/A",
+    "A4_pseudoreplication": "PASS (cell-level & day-level checked)",
+    "A5_boundary_fov": "N/A",
+    "A6_scale_invariance": "FAIL: Zero-peak-detector Hilbert rho(A,omega)=+0.071 has OPPOSITE sign to q>0",
+    "A7_bio_confounders": "FAIL: Non-stationary bell-shaped culture amplitude (peaks k=2) vs period slowing (peaks k=4-5) reproduced by cross-cell null (p=0.266)",
+    "A8_circularity": "FAIL: Shared-endpoint peak p_{k+1} + SavGol(61,2) 2.46x peak over-splitting induced symmetric coupling (Arise->T_before=+0.371 vs Arise->T_after=+0.378); zero-overlap detrended/differenced metrics collapse to <=0"
+  },
+  "auditor_notes": "REJECTED / DECISIVELY FALSIFIED ON GATES 1, 2, 3 & 5. Attack #2 proved the Explorer's +0.300 signal was a triple artifact of: (1) SavGol(61,2) high-pass peak over-splitting (1,087 vs Webb's 442 cycles), (2) shared-endpoint peak p_{k+1} leakage (symmetric Arise->T_before=+0.371 vs Arise->T_after=+0.378; zero-overlap detrended/diff metrics drop to 0.000 to -0.300), and (3) non-stationary population drift (amplitude peaking at cycle 2 while period slows through cycle 4, reproduced by n=2,000 cross-cell shuffled null p=0.266). Zero-peak Hilbert gives +0.071 (opposite sign to q>0). Webb et al. (2016)'s original null conclusion stands."
+}

@@ -1,0 +1,33 @@
+{
+  "candidate_id": "CAND-005",
+  "lead_id": "LEAD-00007",
+  "title": "Species-Timescale Scaling (T_M/T_0)^2, Clonal-Advection-Gating Synergy, and Shear-Amplified Mitotic Collapse Reconcile Hammond (2025) vs. van Oostrom (2026)",
+  "claim": "Explorer claimed pairing clock-phase gating with clonal daughter-insertion advection rescues delayed mitotic collapse (R_loc: 0.646 -> 0.928 clonal -> 0.979 clonal+gated, R_glob: 0.590 -> 0.826 -> 0.908) alongside species (T_M/T_0)^2 scaling and shear-amplified mitotic collapse.",
+  "why_it_matters": "Exposes a subtle agent-based modeling artifact where 1D monoclonal coalescence plus deterministic daughter cell-cycle reset creates an unphysical whole-tissue synchronized mitotic burst.",
+  "evidence_summary": "Independent surgical forensics (audit/audit_attack4_sims.py & audit/audit_attack4d_cand005_forensics.py) reproducing Explorer's exact K=1.6, 4-neighbor, tau=0.16, T_M=0.45 regime (and fixing an ascending-index overwrite bug in Explorer's matched_controls_audit.py line 210): (1) Explorer's 0.665 -> 0.938 -> 0.980 rescue occurs ONLY under deterministic identical cell-cycle reset (`cc_age=0` on both mother & daughter), which drives 100% 1D monoclonal coalescence (`clones_left = 1.0/80`) AND an unphysical whole-tissue mitotic lockstep burst (`maxM_burst = 97.5%` of all 80 cells arresting simultaneously so relative phase lag = 0!); (2) Pure sister-copying control with ZERO intercellular coupling (`K=0`) already yields `R_glob=0.635, R_loc=0.784` (exceeding coupled `static_unc` 0.593/0.665!), proving sister-copying confounding; (3) Adding realistic biological cell-cycle variability (35% CV jitter) or Poisson mitosis COMPLETELY DESTROYS the rescue in 1D (`clonal_gated R_glob=0.362, R_nonsis=0.101` vs `static_unc R_glob=0.593, R_loc=0.665`; Poisson `clonal_gated R_glob=0.173`); (4) In 2D (14x14) with realistic lateral cell mixing (`r_swap=1.0`) + 35% cell-cycle jitter, `clonal_gated` (`R_glob=0.458, R_loc=0.399, R_nonsis=0.342`) is WORSE than `static_unc` (`R_glob=0.664, R_loc=0.540`)!",
+  "orthogonal_summary": "Fails completely in 2D tissues with realistic cell mixing and fails in 1D once realistic 35% cell-cycle variability or Poisson division timing replaces deterministic clonal lockstep.",
+  "failure_boundaries": "The claimed clonal-advection-gating synergy exists exclusively as a 1D deterministic monoclonal-lockstep artifact; meanwhile, the surviving species T_M/T_0 anti-phase peak (T_M = T_0/2 vs small T_M) was already published by Hammond et al. (2025, eLife 106316, Fig. 6E & S3B).",
+  "verification_protocol": "Reproduced directly by audit/audit_attack4_sims.py, audit/audit_attack4d_cand005_forensics.py, and campaign/repro_scripts/reproduce_track_a_audited.py.",
+  "closest_prior_art": "Hammond et al. (2025, eLife 106316, Fig. 6E & Fig. 6-S3B) already established that mitosis is maximally deleterious at T_M = T_0/2 (15m/30m in zebrafish) and benign at small T_M/T_0; shear/nonreciprocal delay sensitivity is a direct corollary of CAND-003/CAND-004.",
+  "primary_p_value": 0.9591,
+  "perm_p_value": 0.9591,
+  "effect_size_summary": "1D clonal_gated w/ 35% jitter R_glob=0.362 vs static 0.593 (FAILS); 2D swap=1 jitter 0.458 vs static 0.664 (REVERSES); K=0 uncoupled R_loc=0.784",
+  "replicate_unit": "N=6-8 independent random seeds across 1D (N=60-80) and 2D (14x14) topologies",
+  "null_model_pass": false,
+  "artifact_checklist_pass": false,
+  "orthogonal_evidence_pass": false,
+  "independent_repro_pass": true,
+  "novelty_tier": "ARTIFACT_OR_FALSE",
+  "repro_script_path": "repro_scripts/reproduce_track_a_audited.py",
+  "artifact_checks": {
+    "A1_convergence": "FAIL: Ascending-index overwrite bug in Explorer matched_controls_audit.py line 210 during simultaneous divisions",
+    "A2_multiseed": "FAIL: Rescue vanishes completely once deterministic identical cc_age reset is replaced by realistic 35% cell-cycle variability or Poisson timing",
+    "A3_clipping_denom": "PASS",
+    "A4_pseudoreplication": "FAIL: 1D clonal insertion collapses 80 independent lineages to 1.0/80 clone (100% clonal coalescence)",
+    "A5_boundary_fov": "FAIL: 1D open-end advection forces monoclonal fixation; in 2D with cell mixing (r_swap=1) + jitter, clonal_gated underperforms static_unc (0.458 vs 0.664)",
+    "A6_scale_invariance": "FAIL: R_loc inflated by sister-copying even at K=0 uncoupled (0.784 > static coupled 0.665) while R_nonsis collapses to 0.101-0.342",
+    "A7_bio_confounders": "FAIL: Unphysical 97.5% whole-tissue simultaneous M-phase burst lockstep drives Explorer's 0.979",
+    "A8_circularity": "FAIL: Sister-copying metric circularity + remaining T_M/T_0 anti-phase peak is already in Hammond et al. (2025)"
+  },
+  "auditor_notes": "REJECTED / DECISIVELY FALSIFIED ON GATES 1, 2, 3 & 5. Attack #4A & #4D uncovered the exact mechanism behind Explorer's dramatic 0.646 -> 0.979 rescue: (1) 1D anterior-ejection clonal insertion collapses the entire 80-cell array into 1 single clone (1.0/80), (2) Explorer's deterministic identical `cc_age=0` reset causes 97.5% of the entire tissue to halt in M-phase simultaneously (eliminating relative phase lag artificially!), and (3) even at K=0 (zero coupling!) sister-copying gives R_loc=0.784. Introducing realistic 35% cell-cycle variability completely collapses the rescue in 1D (0.362 vs static 0.593) and reverses it in 2D with mixing (0.458 vs static 0.664). The surviving T_M/T_0 anti-phase resonance observation is already published in Hammond et al. (2025, eLife)."
+}

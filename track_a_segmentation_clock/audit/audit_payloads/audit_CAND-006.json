@@ -1,0 +1,33 @@
+{
+  "candidate_id": "CAND-006",
+  "lead_id": "LEAD-00008",
+  "title": "In Vivo Mouse PSM Mitosis Displays Trough-Biased Gating and Clonal Sister-Pair Phase Memory Without Arrest Collapse, While Unstratified G1-S-Clock Locking Is Null",
+  "claim": "Explorer claimed van Oostrom et al. (2026) Fig 2B,C shows descending/trough clock-phase bias at mitosis (mean=+2.38 rad, z=-0.283, Rayleigh p=0.011) alongside clonal sister-pair phase coherence and unstratified G1-S null.",
+  "why_it_matters": "Exposes Nuclear Envelope Breakdown (NEBD) optical dilution as a critical imaging artifact in nuclear segmentation-clock reporters during mitosis.",
+  "evidence_summary": "Independent NEBD kill-test directly from raw_data/vanoostrom2026.zip (Fig 2B,C, n=62 interior divisions across N=3 mouse embryos, audit/attack3_vanoostrom_summary.json): (1) Peri-mitotic fluorescence profile shows clock reporter ch1 is ABOVE median BEFORE NEBD (dt=-3: z=+0.400, p=7.3e-3; dt=-2: z=+0.383, p=2.9e-3), then plunges -1.13 SD (p=1.39e-6) right at mitosis (dt=0: z=-0.627, p=1.97e-6; dt=+1: z=-0.776, p=5.21e-8) simultaneously with H2B chromatin condensation spike (ch2 dt=0: z=+0.759, p=2.98e-5) \u2014 a textbook NEBD nuclear-reporter dilution + mitotic rounding artifact; (2) Masking out the NEBD window [t_div-2 .. t_div+2] before Hilbert phase extraction COMPLETELY DESTROYS both the trough bias (z_masked=+0.031, Wilcoxon p=0.261) and circular phase-locking (pooled R collapses 0.288 -> 0.157, Rayleigh p=0.217; strict embryo-level N=3 R collapses 0.959 -> 0.561, exact p=0.414); (3) Strict pre-NEBD forward extrapolation (<= t_div-3 only) shifts mean phase to the OPPOSITE ascending/peak quadrant (sinusoid LSQ mean=-0.64 rad, pooled R=0.199, p=0.0929; embryo-level N=3 p=0.0541); (4) Sister-pair coherence and clock-cell-cycle coupling on this exact dataset are already the published findings of van Oostrom et al. (Nov 2026, Dev. Cell) and Delaune et al. (2012).",
+  "orthogonal_summary": "Fails NEBD masking control, reverses phase quadrant under pre-NEBD extrapolation, fails N=3 embryo-level significance, and shows null unstratified G1-S locking in both Mouse Fig 2F,G (R=0.028, p=0.95) and Human Axioloids Fig 7D,E (R=0.104, p=0.18).",
+  "failure_boundaries": "The claimed trough-phase mitotic gating is an optical NEBD artifact at dt=0..+1 frames; remaining non-artifact observations (sister phase inheritance) are published prior art.",
+  "verification_protocol": "Reproduced directly by audit/audit_attack3_vanoostrom2026.py and campaign/repro_scripts/reproduce_track_a_audited.py.",
+  "closest_prior_art": "van Oostrom et al. (Nov 2026, Developmental Cell 61(11):2213-2227) published this exact dataset demonstrating clock-cell-cycle coupling; Delaune et al. (2012, Dev. Cell) established clonal sister-pair clock phase inheritance.",
+  "primary_p_value": 0.217,
+  "perm_p_value": 0.4144,
+  "effect_size_summary": "NEBD-masked z=+0.031 (p=0.261), pooled R=0.157 (p=0.217), embryo N=3 exact p=0.414; pre-NEBD dip ch1(0)-ch1(-3)=-1.13 SD (p=1.39e-6)",
+  "replicate_unit": "N=3 independent mouse embryos (Fig 2B,C: 62 divisions; Fig 2F,G: 59 G1-S) & N=10 human axioloids (Fig 7D,E)",
+  "null_model_pass": false,
+  "artifact_checklist_pass": false,
+  "orthogonal_evidence_pass": false,
+  "independent_repro_pass": true,
+  "novelty_tier": "ARTIFACT_OR_FALSE",
+  "repro_script_path": "repro_scripts/reproduce_track_a_audited.py",
+  "artifact_checks": {
+    "A1_convergence": "N/A",
+    "A2_multiseed": "FAIL: Individual embryo Rayleigh p-values are 0.24, 0.21, 0.073 (unmasked) and 0.55, 0.10, 0.59 (NEBD-masked)",
+    "A3_clipping_denom": "N/A",
+    "A4_pseudoreplication": "FAIL: Pooling 58-62 divisions from only N=3 embryos; strict embryo-level N=3 NEBD-masked exact p=0.414",
+    "A5_boundary_fov": "PASS (interior divisions filtered)",
+    "A6_scale_invariance": "FAIL: ch1/ch2 ratio z-score drops to -1.05 at dt=0 due to simultaneous NEBD dilution + H2B condensation spike (+0.76 SD)",
+    "A7_bio_confounders": "FAIL: Nuclear Envelope Breakdown (NEBD) causes sudden -1.13 SD intensity drop (p=1.39e-6) at dt=0..+1, entirely generating the apparent trough bias",
+    "A8_circularity": "FAIL: Unmasked Hilbert filter includes the NEBD intensity dip itself to assign trough phase; masking [t_div-2..+2] destroys the signal (p=0.217)"
+  },
+  "auditor_notes": "REJECTED / FALSIFIED ON GATES 1, 2, 3 & 5. Attack #3 uncovered a textbook Nuclear Envelope Breakdown (NEBD) optical dilution artifact: clock fluorescence is actually ABOVE median at dt=-3,-2 (+0.40, +0.38 SD, p=0.0029), then crashes -1.13 SD (p=1.39e-6) at dt=0,+1 concurrently with H2B chromatin condensation (+0.76 SD, p=2.98e-5). Masking out the NEBD window [t_div-2..+2] completely abolishes the trough bias (z=+0.031, p=0.261; pooled Rayleigh p=0.217; N=3 embryo exact p=0.414), and strict pre-NEBD extrapolation points to the opposite ascending/peak quadrant (-0.64 rad, p=0.093). Furthermore, clonal sister coherence is KNOWN_REDISCOVERY of Delaune (2012) & van Oostrom (2026)."
+}

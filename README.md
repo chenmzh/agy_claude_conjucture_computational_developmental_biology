@@ -38,5 +38,25 @@ A hardened, multi-subagent implementation of Anthropic's **Claude Conjectures** 
   - Zero-Trust Red-Team Audit Report: [`track_b_waddington_geometry/red_team_audit_report.md`](track_b_waddington_geometry/red_team_audit_report.md)
   - One-Click Reproduction Script: [`track_b_waddington_geometry/campaign/repro_scripts/reproduce_track_b_audited.py`](track_b_waddington_geometry/campaign/repro_scripts/reproduce_track_b_audited.py)
 
-## Reproduction Note
-Third-party empirical archives (`*/raw_data/`) are excluded from git via `.gitignore`; exact unauthenticated `HTTP 200` download URLs (CC0 / CC-BY-4.0 / MIT) are documented in [`literature_scan/scan_06_public_datasets.md`](literature_scan/scan_06_public_datasets.md). Once fetched into `raw_data/`, run each track's standalone reproduction script under `campaign/repro_scripts/` and regenerate the summary figures via `python3 scripts/generate_final_audited_figures.py`.
+## Reproduction & Local Codex Independent Review Quickstart
+
+Third-party empirical archives (`*/raw_data/`) are excluded from git via `.gitignore`. To reproduce everything locally (macOS Apple Silicon / Linux) or launch your local **Codex** for an independent zero-trust cross-model audit:
+
+```bash
+git clone https://github.com/chenmzh/agy_claude_conjucture_computational_developmental_biology.git
+cd agy_claude_conjucture_computational_developmental_biology
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+bash scripts/fetch_raw_data.sh   # downloads all 6 open datasets (~60 MB, no auth)
+
+# Verify one-click audited reproductions
+python3 track_a_segmentation_clock/campaign/repro_scripts/reproduce_track_a_audited.py
+python3 track_b_waddington_geometry/campaign/repro_scripts/reproduce_track_b_audited.py
+python3 scripts/generate_final_audited_figures.py
+
+# Launch local Codex independent zero-trust review (see CODEX_REVIEW_PROMPT.md)
+codex exec "Read CODEX_REVIEW_PROMPT.md in full and execute the complete zero-trust independent scientific audit. Write your independent verification scripts into codex_review/ and your final report to codex_review/CODEX_INDEPENDENT_REVIEW.md."
+```
+
+See [`CODEX_REVIEW_PROMPT.md`](CODEX_REVIEW_PROMPT.md) for the complete 6-point adversarial review protocol.
+

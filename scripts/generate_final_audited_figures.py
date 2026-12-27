@@ -16,7 +16,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 
-BASE = Path("/home/antigravity/chenmzh/agy_claude_conjucture_computational_developmental_biology")
+BASE = Path(__file__).resolve().parent.parent
 
 plt.rcParams.update({
     "font.family": "DejaVu Sans",
